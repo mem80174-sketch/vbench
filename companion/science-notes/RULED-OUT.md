@@ -150,8 +150,8 @@ Credit: Joseph A. Guidetti (module ideas and names), analysis by his assistant. 
 - **BOUNCE-BACK-GRAVITY (LLR EP/Yukawa context + twin)**: twin reproduces LLR EP order of magnitude after one calibration parameter (source: bounce_steady.json)
 - **TWISTED-LIGHT A/B/C**: prediction only (no estimator in the twin) (source: pipeline_check)
 - **GOLDEN-RATIO coincidence test (window-scan null)**: COINCIDENCE TEST; global p 0.455 null; resonance caveat (source: spin_timing)
-- **GOLD-LAYER / SPR**: prediction only (source: pipeline_check)
-- **ELECTRIC-KEY home E-reversal systematic check**: MDE 5-sigma E-odd B 16 fT (1e5 s); free-electron EDM is 7 orders above the bound: systematics only (source: electric_key)
+- **Surface-plasmon (SPR) check**: prediction only
+- **Bench E-field reversal systematic check**: MDE 5-sigma E-odd B 16 fT (1e5 s); free-electron EDM is 7 orders above the bound: systematics only
 - **DENT-SEESAW near-field Newtonian line (lab, ETH-style)**: quadrupole GW strain 1e-43 to 1e-39 (15-20 orders below LIGO scale); only near-field Newtonian dynamic gravity is measurable (source: dent_seesaw)
 - **PULSAR-LINK (NANOGrav)**: FRINGE; pair-correlation (Hellings-Downs) real-data test NOT done (needs raw TOAs + enterprise); free-spectrum fits of EPTA/IPTA/PPTA done separately (source: noise_blind)
 - **CLOCK-ENTANGLE / GIE lab (method only)**: entangling phase 0.2-4 rad for chosen 1e-14 kg, 1 s; beyond demonstrated mesoscopic coherence (source: clock_entangle)
