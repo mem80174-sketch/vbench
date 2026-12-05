@@ -51,7 +51,7 @@ A supplementary check, not part of the pre-registered rule: the 4 s scan wavefor
 
 ## 5. Verdict
 
-**The residual-scan pings are data-tied: they stay fixed while the arms swing.** The scan is drawn from the mock residual slice and is independent of the sweep. That is a property of this sonification, not a measurement of the sky.
+**The residual-scan pings are data-tied: they stay fixed while the arms swing.** The scan is drawn from the mock residual slice and is independent of the sweep. That is a property of this sonification, not a measurement of the sky. The scan pulses staying fixed is true by construction in the generator (the scan does not take the hold as an input), so the test confirms that the code behaves as designed, not anything about the sky.
 
 The pre-registered formal box is **unclear**, because a few short-window peak-frequency picks exceed the 16 Hz cap, and because the single-bin hold control did not pass at every step. Those are limits of the pre-registered pickers, not evidence that the cluster moved with the arms. The design-artefact box is not met at any step. The count, the times, the mean semitone shift, the line-by-line hold check and the scan-waveform correlations all say the same thing: the arms move, the scan does not.
 

@@ -234,3 +234,76 @@ The testable contrast: our side smooths to a dimension of 3 above about 70 to 80
 **Illustration, HYPOTHESIS, not data.** Two interlocking halves (yin-yang style). Our side: a web that is filamentary on small scales and smooth at large scale. White side: coastline-like roughness at every scale, with pockets and dead ends. The gravity nucleus (atom cross) is at the center, with three coloured strands for the proposed double or triple entanglement links to the two cores. Drawn by `../figures/make_ping_map.py` (function `fig_yinyang`).
 
 Status: labeled hypothesis, not a result. No test of Addendum 7 has been run beyond the arithmetic and limit checks tabulated above.
+
+## Addendum 8 (Dec 5, 2026): original and mirror charges, a held-up floor, a driven nuclear rhythm, a clock-drift test, and a floor that rides the waves (HYPOTHESIS)
+
+Everything in this addendum is a HYPOTHESIS of Joseph A. Guidetti, written down with the closest published physics and the real limits it has to meet. Nothing here is a result. No number in this addendum is computed from the song code. Every DOI that could be checked was checked against Crossref on Dec 5, 2026; three older papers have no Crossref DOI and are cited by journal or book only.
+
+### 8.1 White-side forces as the originals, our charges as their mirror images (HYPOTHESIS)
+
+Idea: the forces on the white side are the originals — "pure" plus and minus — and the charges on our side are their mirror images, which Joseph calls "anti-positive" and "anti-negative". On the white side, the negatives are the stronger force.
+
+Closest published precedents (neither confirms the idea):
+
+- The CPT theorem: a local, Lorentz-invariant quantum field theory is invariant under the combined charge conjugation, parity and time-reversal transformation, which relates particles to antiparticles and flips the signs of charges. Lüders, "On the Equivalence of Invariance under Time Reversal and under Particle-Antiparticle Conjugation for Relativistic Field Theories", Kgl. Danske Videnskab. Selskab, Mat.-Fys. Medd. 28, no. 5, 1–17 (1954) — no Crossref DOI found. Pauli, "Exclusion Principle, Lorentz Group and Reflection of Space-Time and Charge", in *Niels Bohr and the Development of Physics*, ed. W. Pauli (Pergamon / McGraw-Hill, 1955), pp. 30–51 — no original-publication DOI found. A later reprint appears as doi:10.1007/978-3-322-90270-2_41 (pages 459–479 of a 1988 collection); that DOI is not the 1955 source.
+- Mirror matter, already cited in Addendum 7 (Holdom kinetic mixing, and the asymmetric-mirror and cold-mirror limits tabulated there).
+
+Correction to keep: CPT is a symmetry of the laws, not a ranking of two sides. It does not say that one sector's charges are the originals and the other's are copies, and it does not say that white-side negatives are the stronger force. Mirror matter is a published hypothesis for a hidden sector with its own charges; the limits in Addendum 7 still apply. "Stronger force" here means the white-side negatives relative to the white-side positives in this idea, not the strong nuclear force, and not a claim about a stronger or lesser anything else.
+
+### 8.2 Atoms don't run dry: a floor held up by an entanglement link or tunnel (HYPOTHESIS)
+
+Correction, stated kindly: a ground-state atom spends no energy. That is ordinary quantum mechanics. Once the atom is in its ground state, there is no lower state for it to decay to, so it does not radiate and it does not run down. The quantum floor is why.
+
+Joseph's sharpened version: the atom sits at its lowest, but not THE lowest. The floor it sits on is held up by an entanglement link or tunnel to the gravity nucleus (the atom cross of Addendum 2) and the white side.
+
+Closest published precedents that the surroundings can set the floor (they do not show a link to a cosmic nucleus):
+
+- A vacuum that is not the absolute lowest: Coleman, "Fate of the false vacuum: Semiclassical theory", Phys. Rev. D 15, 2929–2936 (1977), doi:10.1103/PhysRevD.15.2929. A metastable, or "false", vacuum can sit above a lower true vacuum.
+- The Lamb shift: Lamb and Retherford, "Fine Structure of the Hydrogen Atom by a Microwave Method", Phys. Rev. 72, 241–243 (1947), doi:10.1103/PhysRev.72.241. The 2S–2P interval in hydrogen is shifted by the atom's coupling to the surrounding electromagnetic vacuum.
+- The Casimir effect: Casimir, "On the attraction between two perfectly conducting plates", Proc. Kon. Ned. Akad. Wet. 51, 793–795 (1948) — no Crossref DOI found. Measured by Lamoreaux, "Demonstration of the Casimir Force in the 0.6 to 6 μm Range", Phys. Rev. Lett. 78, 5–8 (1997), doi:10.1103/PhysRevLett.78.5. The force between the plates depends on the boundary conditions of the surrounding vacuum modes.
+
+Correction to keep: these results show that a floor can be set by the vacuum and by nearby boundaries, and that a floor need not be the absolute lowest (false vacuum). They do not show that an atom's ground state is held up by an entanglement link or tunnel to a gravity nucleus or to a white side. The ordinary statement still stands: a ground-state atom spends no energy.
+
+### 8.3 A time-crystal-like rhythm inside the nucleus, driven from the white side (HYPOTHESIS)
+
+Idea: there is a time-crystal-like rhythm inside the nucleus, driven from the white side.
+
+Closest published precedents:
+
+- The original proposal: Wilczek, "Quantum Time Crystals", Phys. Rev. Lett. 109, 160401 (2012), doi:10.1103/PhysRevLett.109.160401.
+- A no-go for a time crystal in the ground state of a time-independent Hamiltonian: Watanabe and Oshikawa, "Absence of Quantum Time Crystals", Phys. Rev. Lett. 114, 251603 (2015), doi:10.1103/PhysRevLett.114.251603.
+- Driven, discrete time crystals (no free energy): Zhang et al., "Observation of a discrete time crystal", Nature 543, 217–220 (2017), doi:10.1038/nature21413; Choi et al., "Observation of discrete time-crystalline order in a disordered dipolar many-body system", Nature 543, 221–225 (2017), doi:10.1038/nature21426. Both are periodically driven (Floquet) systems. They show subharmonic response to the drive; they do not produce free energy, and they do not run without the drive.
+
+Correction to keep: a ground-state, undriven time crystal inside a nucleus would run into the Watanabe–Oshikawa no-go. The closest published experiments are driven, and they do not output free energy. The idea as stated is a driven rhythm, so the no-go for a ground-state time crystal does not by itself rule it out; there is still no observation of a time crystal inside a nucleus, and no observation of a drive from a white side. This addendum does not claim a source of free energy.
+
+### 8.4 Test hook: if the link wobbled, clocks of different species would drift (HYPOTHESIS)
+
+If the entanglement link or tunnel wobbled, atomic clocks of different species would drift against each other, because their transition frequencies depend differently on the fine-structure constant and on other couplings.
+
+This is a proposed test, not a measurement. Existing comparisons already limit how much such a drift can be:
+
+- Rosenband et al., "Frequency Ratio of Al+ and Hg+ Single-Ion Optical Clocks; Metrology at the 17th Decimal Place", Science 319, 1808–1812 (2008), doi:10.1126/science.1154622. They report ν_Al+/ν_Hg+ = 1.052871833148990438(55), a fractional uncertainty of 5.2 × 10^{-17}, and a constraint α̇/α = (−1.6 ± 2.3) × 10^{-17} per year, from repeated measurements over the year before the paper.
+- Derevianko and Pospelov, "Hunting for topological dark matter with atomic clocks", Nature Physics 10, 933–936 (2014), doi:10.1038/nphys3137. A proposal that a clock network would desynchronize if a defect swept through; the paper itself is a method, not a numerical exclusion.
+- Wcisło et al., "New bounds on dark matter coupling from a global network of optical atomic clocks", Sci. Adv. 4, eaau4869 (2018), doi:10.1126/sciadv.aau4869. Yb and Sr clocks at four laboratories on three continents. No signal consistent with a dark-matter coupling was identified. For a defect size comparable to Earth (d = 10,000 km) they report |δα/α| < 1.6 × 10^{-16} (95% CL), almost two orders of magnitude better than their previous best; the improvement approaches three orders of magnitude at d = 900 km.
+- BACON Collaboration, "Frequency ratio measurements at 18-digit accuracy using an optical clock network", Nature 591, 564–569 (2021), doi:10.1038/s41586-021-03253-4. Optical clocks based on 27Al+, 87Sr and 171Yb, with frequency ratios measured at fractional uncertainties at or below 8 × 10^{-18}. The published abstract says they derive improved constraints on the coupling of ultralight bosonic dark matter to Standard Model fields. The numerical coupling-parameter bounds are given as a function of particle mass in the paper's Fig. 4; a single quoted number was not taken from that figure here.
+
+Correction to keep: these papers constrain a slow drift of α and transient or ultralight dark-matter couplings. They do not test an entanglement link or tunnel to a gravity nucleus. A wobble of that link, if it moved different species differently, would have to sit inside the limits already reported. No test of this hook has been run beyond quoting those published limits.
+
+### 8.5 "The floor rides the waves" (HYPOTHESIS)
+
+Idea: like the breathing nucleus of Addendum 5, the atom is not sitting at its lowest point all the time. It rises and sinks with the universe's waves, so we only ever see the perceived floor, or floors, and cannot see into the dips or over the humps.
+
+Closest published precedents (they do not confirm a cosmic wave under the atomic floor):
+
+- Zero-point motion from the uncertainty principle: even in its ground state, a bound quantum system fluctuates. Heisenberg, "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik", Z. Phys. 43, 172–198 (1927), doi:10.1007/BF01397280. This is ordinary quantum mechanics, not a cosmic wave.
+- Gravitational redshift of clocks, which shows that the rate we read depends on height in a gravitational potential:
+  - Chou, Hume, Rosenband and Wineland, "Optical Clocks and Relativity", Science 329, 1630–1633 (2010), doi:10.1126/science.1192720. Two 27Al+ clocks; a height change of 33 cm produced a fractional frequency shift of (4.1 ± 1.6) × 10^{-17}.
+  - Bothwell et al., "Resolving the gravitational redshift across a millimetre-scale atomic sample", Nature 602, 420–424 (2022), doi:10.1038/s41586-021-04349-7. A linear frequency gradient consistent with the gravitational redshift was measured within one millimetre-scale sample of ultracold strontium. Predicted gradient at Earth's surface: −1.09 × 10^{-19} mm^{-1}. After systematic corrections, the reported gradient is −9.8(2.3) × 10^{-20} mm^{-1}, consistent with the prediction. A synchronous comparison of two regions of the same sample reached a fractional frequency uncertainty of 7.6 × 10^{-21}.
+- Clocks as gravitational-wave detectors: Kolkowitz et al., "Gravitational wave detection with optical lattice atomic clocks", Phys. Rev. D 94, 124043 (2016), doi:10.1103/PhysRevD.94.124043. A proposal for a two-satellite, single-baseline comparison sensitive to gravitational waves from about 3 mHz to 10 Hz. It is a design paper, not a detection, and the proposed signal is a differential shift between two separated clocks, not a common-mode shift of all clocks at once.
+- Only energy differences are measurable; the absolute vacuum energy couples only to gravity: Weinberg, "The cosmological constant problem", Rev. Mod. Phys. 61, 1–23 (1989), doi:10.1103/RevModPhys.61.1. This is the published statement of why an absolute floor is hard to see, and why the vacuum energy is constrained by gravity (the cosmological constant). It does not say that atoms ride cosmic waves.
+
+Test hook: a common-mode periodic modulation of clock frequencies, the same at every clock, matching the sky-uniform periodic signal proposed in Addendum 5 for a breathing nucleus. That is a different signature from the differential gravitational-wave comparison in Kolkowitz et al. 2016, and from the species-dependent drift in section 8.4. As already noted in Addendum 5, whether a sky-uniform periodic modulation was tested in the NANOGrav 15-year individual-source search was not checked, and because the idea fixes no period, any search would need a look-elsewhere correction. No test of this hook has been run.
+
+Correction to keep: redshift shows that clock rates follow gravitational potential, and Weinberg shows that we measure energy differences, not an absolute vacuum energy. Zero-point motion is a local quantum fluctuation, not a ride on a cosmic wave. None of these results shows that an atom's floor rises and sinks with the universe's waves, or that the dips and humps of those waves are hidden from us. The idea remains a hypothesis stacked on Addendum 5.
+
+Status: labeled hypothesis, not a result. No test of Addendum 8 has been run beyond quoting the published clock and coupling limits above.
