@@ -1,0 +1,7 @@
+dataset,Neff_mean,Neff_sd,dN95_untruncated_one_sided_(ours),dN95_truncated_dN>=0_(ours),verification,source
+"Planck 2018 TT,TE,EE+lowE (PDG)",2.92,0.18,0.17209999999999992,0.2807,V,Planck 2018 A&A 641 A6; ACT DR6 (Calabrese et al. 2025 JCAP); PDG 2025 BBN review; values as listed in the PDG tables/papers; SM Neff = 3.044
+Planck 2018 +lensing+BAO,2.99,0.17,0.22565000000000035,0.29960000000000003,V,Planck 2018 A&A 641 A6; ACT DR6 (Calabrese et al. 2025 JCAP); PDG 2025 BBN review; values as listed in the PDG tables/papers; SM Neff = 3.044
+ACT DR6 P-ACT-LB,2.86,0.13,0.02984999999999971,0.16160000000000002,V,Planck 2018 A&A 641 A6; ACT DR6 (Calabrese et al. 2025 JCAP); PDG 2025 BBN review; values as listed in the PDG tables/papers; SM Neff = 3.044
+CMB-SPA (Planck+ACT+SPT-3G),2.81,0.12,0.0,0.1279,V,Planck 2018 A&A 641 A6; ACT DR6 (Calabrese et al. 2025 JCAP); PDG 2025 BBN review; values as listed in the PDG tables/papers; SM Neff = 3.044
+"BBN only (Yp + D/H), PDG 2025",2.898,0.141,0.08594500000000016,0.19690000000000002,V,Planck 2018 A&A 641 A6; ACT DR6 (Calabrese et al. 2025 JCAP); PDG 2025 BBN review; values as listed in the PDG tables/papers; SM Neff = 3.044
+ACT + BBN,2.89,0.11,0.02695000000000025,0.1373,V,Planck 2018 A&A 641 A6; ACT DR6 (Calabrese et al. 2025 JCAP); PDG 2025 BBN review; values as listed in the PDG tables/papers; SM Neff = 3.044

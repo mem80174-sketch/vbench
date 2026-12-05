@@ -20,6 +20,8 @@
 | NANOGrav 15-yr spectral pipeline | `vbench.ng15` | Agazie et al. 2023: A = 6.4 (+4.2/−2.7)e-15, γ = 3.2 ± 0.6; A(γ=13/3) = 2.4 (+0.7/−0.6)e-15 | CALIBRATED: max-likelihood fit A = 7.1e-15, γ = 3.12, A(13/3) = 2.7e-15, all inside the published 90% intervals (agreement test, not an independent re-derivation) |
 | Expanding ring BEC (analog) | `vbench.ringbec` | Eckel et al. 2018: R 11.3→46.4 µm in 23.1 ms, rim speed ≈ 1.3 c, ω_i/ω_f ∝ a^(9/7) | CALIBRATED-SCALING: the exponent is *set* from the published expectation and c0 is derived from the 1.3 c figure, so the tests are consistency checks, not independent validation. Amplitude and Hubble friction are not calibrated |
 
+Companion material (music and hypothesis notes) is in companion/; it is not part of the package.
+
 ## Install and test
 
 From the repository root:

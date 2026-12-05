@@ -1,0 +1,34 @@
+{
+ "credit": "Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot)",
+ "wavs": [
+  {
+   "path": "PUBLIC-CHORD.wav",
+   "duration_s": 60.0,
+   "peak_dBFS": -3.0,
+   "sr": 44100
+  },
+  {
+   "path": "PUBLIC-FORWARD-INVERSE.wav",
+   "duration_s": 60.0,
+   "peak_dBFS": -3.0,
+   "sr": 44100
+  },
+  {
+   "path": "PUBLIC-SYMPHONY.wav",
+   "duration_s": 60.0,
+   "peak_dBFS": -3.0,
+   "sr": 44100
+  }
+ ],
+ "mp3s": [
+  "PUBLIC-CHORD.mp3",
+  "PUBLIC-FORWARD-INVERSE.mp3",
+  "PUBLIC-SYMPHONY.mp3"
+ ],
+ "duration_s": 60.0,
+ "peak_dBFS": -3.0,
+ "fade_s": 0.5,
+ "attach_for_x": "PUBLIC-SYMPHONY.mp3",
+ "notes": "Track 1 is the in-tune chord. Track 2 is the crab canon (forward plus time-reverse) with a quieter interval inversion. Track 3 is the full public symphony, including the published cosmic voices, a 1 Hz / 0.25 Hz percussion pulse, and a short schematic GW150914 chirp at the published 35-150 Hz bounds.",
+ "companion_note": "Only the mp3 files are included in this companion folder; the WAV masters named under \"wavs\" are not included."
+}
