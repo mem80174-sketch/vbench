@@ -16,7 +16,7 @@ Companion to `WHEEL-PORTAL-SKETCH-NOTE.md`. It collects what came out of the Dec
 
 Each entry gives the idea in public-safe words, the closest published precedent (DOI checked against Crossref on Dec 5, 2026 unless marked), and a concrete test hook. Results for each hook are in section 2.
 
-**H1. A "universal song" built from published natural frequencies** (Joseph, Dec 4, about 10:28 PM PT; made public as the bait at about 11:02 PM PT).
+**H1. A "universal song" built from published natural frequencies** (Joseph, Dec 4, about 10:28 PM PT; made public at about 11:02 PM PT).
 Take measured frequencies from the sky and the lab (Earth resonances, pulsar spins, the hydrogen line, solar oscillations, a galaxy-cluster pressure wave), move them into hearing range by whole octaves only so every ratio stays exact, and play them together.
 - Precedent: NASA and LIGO sonification of real data. The Perseus cluster ripples (Fabian, Sanders, Allen et al., MNRAS 344, L43, 2003, doi:10.1046/j.1365-8711.2003.06902.x). The public note derived from it is 475.70 Hz after +57 octaves (`PERSEUS-NOTE-PROVENANCE-*.json`; the period is only "about", so the pitch is good to roughly a semitone). The GW150914 chirp (Abbott et al., PRL 116, 061102, 2016, doi:10.1103/PhysRevLett.116.061102).
 - Test hook: a pre-registered focus-and-surround test (section 2, rows 1–3). Anyone can regenerate the audio from `PUBLIC-VOICES-*.json` and `MUSICAL-EQUATION.md`.
@@ -265,7 +265,8 @@ This note is part of the `companion/` folder of the vbench repository.
 - Song method and write-up: `PUBLIC-METHOD.md`, `PUBLIC-WRITEUP.md` (this folder) and `../music/MUSICAL-EQUATION.md`.
 - Hidden-force atlas draft: `hidden-force-atlas/` (the figure `HIDDEN-FORCE-ATLAS.png` and the write-up draft).
 - Lists of no-hit results and look-elsewhere counts: `RULED-OUT.md`, `LOOK-ELSEWHERE.md`.
-- Sketch note with Addendums 1 to 4: `WHEEL-PORTAL-SKETCH-NOTE.md`.
+- Sketch note with Addendums 1 to 5: `WHEEL-PORTAL-SKETCH-NOTE.md`.
+- Per-track and per-item guides (what, why, how, tests, side stories): `../music/SONG-GUIDE.md` and `STORY-GUIDE.md`.
 - Some other working files named in the text (twin result tables, ranking and bench-plan lists, the citation check log) are not part of this companion.
 
 Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot).

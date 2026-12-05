@@ -71,7 +71,7 @@ Credit: Joseph A. Guidetti (module ideas and names), analysis by his assistant. 
 
 **Surprise-combo list: empty - no hybrid beats its parts after the BIC penalty and look-elsewhere correction.**
 
-## Blind injections inside the hybrids (Big-Dog style; keys sealed in PRIVATE-LAYER, sha256 079b315419d683e434b681e557b20b6f064f4f90134ad627cb21b5e4b72e8120 / CLACKER 44a508df59694365c8e9b73a7c400a08e124946be5b8c95a656c7173bc12bbac)
+## Blind injections inside the hybrids (Big-Dog style; keys sealed before unblinding, sha256 079b315419d683e434b681e557b20b6f064f4f90134ad627cb21b5e4b72e8120 / CLACKER 44a508df59694365c8e9b73a7c400a08e124946be5b8c95a656c7173bc12bbac)
 
 | hybrid | mocks | injected | recovered | recovery rate | false positives | missed amplitudes |
 |---|---|---|---|---|---|---|

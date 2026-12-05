@@ -21,9 +21,16 @@ companion/
   posts/            draft social-post text (a draft only; nothing was posted)
 ```
 
+## Guides
+
+Two guides explain what each item is, why it was made, how, which tests it went through, the exact results, side stories, dead ends and open hypotheses:
+
+- `music/SONG-GUIDE.md`: every track, the "dent" and how the songs were used in the tests.
+- `science-notes/STORY-GUIDE.md`: the science notes, the hidden-force atlas, the sketch and its addenda, and the draft post.
+
 ## How to listen
 
-Open any `.mp3` in `music/` in a normal audio player. The tracks are mono or stereo, 44.1 kHz, peaking about -3 dBFS. They are stacked mid and high tones and can sound bright on headphones, so start at a moderate volume. The orbital pans and Shepard–Risset strands are written for headphones.
+Open any `.mp3` in `music/` in a normal audio player. The tracks are mono or stereo, 44.1 kHz (the Moon track is 22.05 kHz), and the long tracks peak about -3 dBFS (the five 12-second solos decode near 0 dBFS, so keep the volume moderate). They are stacked mid and high tones and can sound bright on headphones, so start at a moderate volume. The orbital pans and Shepard–Risset strands are written for headphones.
 
 Suggested order:
 
@@ -52,12 +59,14 @@ Every input frequency and its published source is listed in `music/PUBLIC-VOICES
 | `PUBLIC-VOICES.json` | input frequencies with published sources and octave maps |
 | `PUBLIC-AUDIO-MAP.json` | track metadata (the WAV masters it names are not included) |
 | `README-COMPOSE-EQUATION.md` | listening notes for the equation tracks |
+| `SONG-GUIDE.md` | per-track guide: why, how, tests, results, open ideas |
 
 ### science-notes/
 | File | What it is |
 |---|---|
 | `SCIENCE-NOTES-DEC4-5.md` | hypotheses, tests with exact numbers, comparison with published limits, open questions for a reviewer |
-| `WHEEL-PORTAL-SKETCH-NOTE.md` | sketch hypothesis (two sides, rings, "atom cross") with Addendums 1 to 4, each mapped to published precedents |
+| `WHEEL-PORTAL-SKETCH-NOTE.md` | sketch hypothesis (two sides, rings, "atom cross") with Addendums 1 to 5, each mapped to published precedents |
+| `STORY-GUIDE.md` | guide to every item in this folder: big picture, side stories, dead ends, open hypotheses |
 | `PUBLIC-WRITEUP.md`, `PUBLIC-METHOD.md`, `PUBLIC-METHOD-ADD-EQUATION.md` | plain-language write-up and the pre-registered test method |
 | `RULED-OUT.md`, `LOOK-ELSEWHERE.md` | every no-hit result and every look-elsewhere trial count |
 | `hidden-force-atlas/` | draft map of published hidden-force limits (write-up, figure, data tables, digitiser scripts) |

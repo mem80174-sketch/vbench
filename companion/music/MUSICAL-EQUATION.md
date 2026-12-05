@@ -41,11 +41,11 @@ f_audible(λ) = 220 Hz × (750 nm / λ), so 750 nm maps to 220 Hz and 380 nm map
 - F14: f = 377.0 Hz, σ = 1.0, A = 0.07, f_pan = 0.09 Hz, τ = 0.55 s, role = fib
 - F15: f = 610.0 Hz, σ = -1.0, A = 0.07, f_pan = 0.1 Hz, τ = 0.55 s, role = fib
 - F16: f = 987.0 Hz, σ = 1.0, A = 0.07, f_pan = 0.11 Hz, τ = 0.55 s, role = fib
-- HIS41: f = 41.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = his
-- HIS18: f = 72.0 Hz, σ = 1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = his
-- HIS7: f = 56.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = his
-- HIS9: f = 72.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = his
-- HIS13: f = 52.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = his
+- TONE41: f = 41.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = tone
+- TONE72A: f = 72.0 Hz, σ = 1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = tone
+- TONE56: f = 56.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = tone
+- TONE72B: f = 72.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = tone
+- TONE52: f = 52.0 Hz, σ = -1.0, A = 0.06, f_pan = 0.07 Hz, τ = 0.5 s, role = tone
 - 15Hz: f = 15.0 Hz, σ = -1.0, A = 0.05, f_pan = 0.0 Hz, τ = 0.7 s, role = ratio
 - 16Hz: f = 16.0 Hz, σ = 1.0, A = 0.05, f_pan = 0.0 Hz, τ = 0.7 s, role = ratio
 - 528: f = 528.0 Hz, σ = 1.0, A = 0.05, f_pan = 0.08 Hz, τ = 0.45 s, role = color

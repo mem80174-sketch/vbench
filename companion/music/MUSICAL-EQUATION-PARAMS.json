@@ -74,52 +74,52 @@
    "tau": 0.55
   },
   {
-   "name": "HIS41",
+   "name": "TONE41",
    "f": 41.0,
    "s": -1.0,
    "A": 0.06,
    "fpan": 0.07,
-   "role": "his",
+   "role": "tone",
    "tau": 0.5,
    "k": 0
   },
   {
-   "name": "HIS18",
+   "name": "TONE72A",
    "f": 72.0,
    "s": 1.0,
    "A": 0.06,
    "fpan": 0.07,
-   "role": "his",
+   "role": "tone",
    "tau": 0.5,
    "k": 2
   },
   {
-   "name": "HIS7",
+   "name": "TONE56",
    "f": 56.0,
    "s": -1.0,
    "A": 0.06,
    "fpan": 0.07,
-   "role": "his",
+   "role": "tone",
    "tau": 0.5,
    "k": 3
   },
   {
-   "name": "HIS9",
+   "name": "TONE72B",
    "f": 72.0,
    "s": -1.0,
    "A": 0.06,
    "fpan": 0.07,
-   "role": "his",
+   "role": "tone",
    "tau": 0.5,
    "k": 3
   },
   {
-   "name": "HIS13",
+   "name": "TONE52",
    "f": 52.0,
    "s": -1.0,
    "A": 0.06,
    "fpan": 0.07,
-   "role": "his",
+   "role": "tone",
    "tau": 0.5,
    "k": 2
   },
