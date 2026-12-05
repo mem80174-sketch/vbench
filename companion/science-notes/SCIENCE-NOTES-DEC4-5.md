@@ -265,7 +265,7 @@ This note is part of the `companion/` folder of the vbench repository.
 - Song method and write-up: `PUBLIC-METHOD.md`, `PUBLIC-WRITEUP.md` (this folder) and `../music/MUSICAL-EQUATION.md`.
 - Hidden-force atlas draft: `hidden-force-atlas/` (the figure `HIDDEN-FORCE-ATLAS.png` and the write-up draft).
 - Lists of no-hit results and look-elsewhere counts: `RULED-OUT.md`, `LOOK-ELSEWHERE.md`.
-- Sketch note with Addendums 1 to 5: `WHEEL-PORTAL-SKETCH-NOTE.md`.
+- Sketch note with Addendums 1 to 6: `WHEEL-PORTAL-SKETCH-NOTE.md`.
 - Per-track and per-item guides (what, why, how, tests, side stories): `../music/SONG-GUIDE.md` and `STORY-GUIDE.md`.
 - Some other working files named in the text (twin result tables, ranking and bench-plan lists, the citation check log) are not part of this companion.
 

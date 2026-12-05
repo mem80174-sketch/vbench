@@ -223,7 +223,59 @@ A simulation or twin only knows the rules put into it, so none of these tests ca
 
 The generator scripts are not part of this folder. The numeric result files named in the notes (`FOCAL-SURROUND`, `GOLDEN`, `FIB-NEG`, the dent-region fit, the residual search) are also not included; the numbers in this guide are copied from them.
 
-## 7. Open questions this guide leaves for a reviewer
+
+## 7. Noise, leftovers and honesty
+
+This section collects every noise floor, leftover, near-miss, withdrawn result, miss, control that could not be told apart, small-sample caveat and unverified citation that belongs to the songs and the dent tests. Nothing here is upgraded into a detection. Wider module leftovers are in `../science-notes/STORY-GUIDE.md`.
+
+### Noise floors (from the noise budget and the residual search)
+
+- Quantization, 16-bit uniform: the budget lists an rms of about 8.6e-6 of full scale (LSB / sqrt(6)), at a peak of -3 dBFS. The unblinded residual of the compose has rms 8.808883434393506e-06 against a mix rms of 0.08496232577808426 (about 80 dB down), which matches that floor.
+- Numerical / float64 rounding: expected far below quantization. A positive sine plus its exact invert cancels to -275.65 dB in the audio buffer and -632.09 dB on the focus grid.
+- Sampling: 44,100 Hz, 60 s, analytic sines (no interpolation). The Moon track is the exception, at 22.05 kHz.
+- Thermal / Johnson noise: listed for a future lab readout, not added to the digital files.
+- Environmental / room noise: not added to the digital compose. Earth modes are voices, not a noise floor.
+- Spectral leakage: Hann-window sidelobes in the residual FFT, folded into the independent-bin count (taken conservatively as n/4) and into the injection-recovery curve.
+- Look-elsewhere thresholds used on the song tests: focal-surround local z 7.0515 (n = 324,000); golden 7.0261 (n = 270,000); Fibonacci/negative 6.9545 (n = 162,000); residual line search 7.1502 (n = 661,500). Across the whole run, 15,063 trials (excluding a 360,000-bin axion-like family) give local z 5.22 for 3-sigma global and 6.61 for 5-sigma global.
+- Background mean intensity on the 8 m shell of the field model: 43.226907. The grid stops where the tuned ring has fallen to about 1.15 times that.
+- Independent replication (full-length line search): a steady sine is recovered at about 0.064 sigma (about 5.6e-7 of full scale, about -125 dBFS peak) in about 75 to 88 percent of cases. Block-level limits 0.29 to 0.54 sigma (-106 to -112 dBFS).
+- Bench-twin noise inputs (leak drift 1e-3, room noise -59 dB, repeatability 1 to 3 percent) are assumed, not measured. Twin minimum-detectable values could move by about 3 times either way.
+
+### Leftovers and near-miss candidates, and their fate
+
+- Residual line search, one unblinded look: 4,123 candidates flagged. They are explained as a Gaussian threshold applied to exponentially distributed periodogram bins, plus 16-bit rounding lines. A later dither re-test confirmed undithered quantization distortion; the full-mix residual is clean. Injected lines were recovered 8 of 8 at every tested SNR from 0.25 to 8. No leftover is claimed as a signal.
+- Odd-feature finder (thresholds frozen first): z flag 5.0; 5 flags; 0 unexplained by the model.
+- Independent replication: 0 candidates for anything new. Every flag had an ordinary cause (16-bit rounding of repeating or drifting waveforms, rounding of fading tails, one exact sign-flipped file). Two sample-entropy cells failed confirmation (p = 0.18 and 0.08) and are not candidates. One earlier label ("-596 dB") could not be reproduced in any of 288 formula combinations and is not quoted.
+- Forward plus inverse on the focal-surround grid: mean displacement 0.4344 m, maximum 3.1108 m in one phase step, annular-maximum fraction 0.125, local z of the mean displacement -1.119. That did not survive look-elsewhere correction (threshold 7.0515). Finite-N time-reversal side lobes can make a ring-shaped maximum without a new effect.
+- An exact cancellation between two voices at 72 Hz was found and kept as a deliberate "still point" stem, not as a detection.
+- Blind-injection rehearsal: 0 false alarms in 356 background trials; 100 percent efficiency at or above 1 times the effective minimum detectable level.
+
+### Withdrawn artefacts and broken controls
+
+- Dent-region cup fit, first version (r1): 1 "survivor" with a drive depth of z about -29. That number came from resampling points with weights that favoured already-negative values. It was withdrawn. The fair repeat (r2), tagged only and not reweighted, has 0 survivors (8 trials, threshold 5.387). Dent-wide well depth A = -0.08041, z = -0.9496, r^2 = 0.000295, n = 1,896, consistent with noise. r1 is kept on record as withdrawn.
+- A circular "outside" proxy was found to be void; every conclusion drawn from it was withdrawn. The replacement image-source model gave 0 flags.
+- A one-dimensional "shuffle" control only permuted mode indices and still focused, so it was not a control. It was replaced by a 3D shuffle of wave-vector directions (mean displacement 1.3675 m, against 0.30 m tuned).
+- A truncating 16-bit quantizer was replaced by rounding with dither.
+- A first droplet-injection test used the wrong template and was withdrawn.
+
+### Misses, and controls that could not be told apart
+
+- BAO rewind: an injected +50 percent sphere was not recovered (z = 1.8 at the true centre). Residual tails were non-Gaussian. The real BOSS reconstruction was not run.
+- Golden-angle wave-vector set and the rational-angle control gave the same printed numbers (mean displacement 0.30 m, peak intensity 1,284.9653). The linear model cannot tell them apart.
+- A 10 K water-path detune, and an out-of-phase boxcar gate, also left the peak on the 0.48 m grid (mean 0.30 m, max 0.48 m) in the primary surround run, so on this grid those controls did not move the peak either.
+
+### Small-sample caveats
+
+- The golden anti-lock table used 8 releases per row. The all-phi arm had the smallest mean fractional miss (0.245), not the largest, which goes against the "anti-lock" expectation. That is a dead end on a small sample, not a finding.
+- The dent-region day-like and night-like tags were deterministic stand-ins from the point index, not measured conditions.
+- The 12-second stereo solos decode to about 0.0 to +0.1 dBFS, not -3 dBFS, so they can clip on some players.
+
+### Unverified citations and two derivations
+
+- In the sketch note, Addendum 4, the arXiv id 2409.03680 and the BICEP/Keck figure r < 0.036 were not confirmed in this pass and remain unverified.
+- The Perseus row exists in two derivations about 1 percent apart (press-release arithmetic at +55 octaves, 120.096 Hz, versus the paper period at +57 octaves, 475.70 Hz). The track uses the first. The pitch is good only to about a semitone because the source says "about" twice.
+
+## 8. Open questions this guide leaves for a reviewer
 
 1. Is a zero-survivor result from a linear time-reversal model informative at all about a "dent", or trivial by construction?
 2. Is a cup template on leftover residuals a meaningful way to look for a bend, or should that test be dropped?

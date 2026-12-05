@@ -65,7 +65,7 @@ Every input frequency and its published source is listed in `music/PUBLIC-VOICES
 | File | What it is |
 |---|---|
 | `SCIENCE-NOTES-DEC4-5.md` | hypotheses, tests with exact numbers, comparison with published limits, open questions for a reviewer |
-| `WHEEL-PORTAL-SKETCH-NOTE.md` | sketch hypothesis (two sides, rings, "atom cross") with Addendums 1 to 5, each mapped to published precedents |
+| `WHEEL-PORTAL-SKETCH-NOTE.md` | sketch hypothesis (two sides, rings, "atom cross") with Addendums 1 to 6, each mapped to published precedents |
 | `STORY-GUIDE.md` | guide to every item in this folder: big picture, side stories, dead ends, open hypotheses |
 | `PUBLIC-WRITEUP.md`, `PUBLIC-METHOD.md`, `PUBLIC-METHOD-ADD-EQUATION.md` | plain-language write-up and the pre-registered test method |
 | `RULED-OUT.md`, `LOOK-ELSEWHERE.md` | every no-hit result and every look-elsewhere trial count |

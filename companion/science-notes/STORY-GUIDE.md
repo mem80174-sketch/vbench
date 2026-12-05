@@ -16,7 +16,7 @@ Each section says what the item is, why it was made, how, what the tests found (
 
 **The map.** The published bounds the modules lean on were gathered on one page, the hidden-force atlas, with quoted numbers strictly apart from our own derived ones.
 
-**The sketch.** On Dec 5 Joseph drew two sides (a bright, white side and our dark side) separated by a wavy surface, with paired water wheels dipping through it. That became `WHEEL-PORTAL-SKETCH-NOTE.md` and, over the day, five addenda: rings as a giant atom, the "atom cross", mass ratio and cores, seeding and torsion snap-back with late waves, and a hollow, breathing nucleus. Each is mapped to published precedents. None has a result.
+**The sketch.** On Dec 5 Joseph drew two sides (a bright, white side and our dark side) separated by a wavy surface, with paired water wheels dipping through it. That became `WHEEL-PORTAL-SKETCH-NOTE.md` and, over the day, six addenda: rings as a giant atom, the "atom cross", mass ratio and cores, seeding and torsion snap-back with late waves, a hollow, breathing nucleus, and a breathing ratio with a flare channel and energy recycling. Each is mapped to published precedents. None has a result.
 
 **What a reader should take from it.** (1) The song and its tests are honest, replicable and null. (2) The ideas are tested where public data exist and are corrected where they conflict with known physics. (3) What is left open is listed as open, not hidden.
 
@@ -79,7 +79,7 @@ Each section says what the item is, why it was made, how, what the tests found (
 - **Gaps (stated, not hidden).** The MICROSCOPE 2022 final-data curve, a universal-alpha LLR curve, the ALPS II prospects line and MAGIS-100/AION curves are missing; the MICROSCOPE curve is the 2018 first-results curve.
 - **Open.** Whether the derived rows (mirror counts, wheel ratio, ghost-pass) should come out of the atlas altogether (open question 8).
 
-## 7. `WHEEL-PORTAL-SKETCH-NOTE.md`: the sketch and its five addenda
+## 7. `WHEEL-PORTAL-SKETCH-NOTE.md`: the sketch and its six addenda
 
 All labelled HYPOTHESIS. The sketch shows a white-light side above and "our side" below, a wavy surface labelled spacetime between them, paired bucket water wheels dipping through it, and the note "they run cross perpendicular like waves thru rings".
 
@@ -89,6 +89,7 @@ All labelled HYPOTHESIS. The sketch shows a white-light side above and "our side
 - **Addendum 3, mass ratio, cores, inflate and deflate.** The Planck split (Omega_c h^2 = 0.120, Omega_b h^2 = 0.0224, ratio about 5.4, not 3) read as hidden side to our side; mirror and shadow matter (Berezhiani; Foot); the cyclic model (Steinhardt and Turok 2002). **Correction kept in the text:** an earlier attribution of dark matter on a parallel brane to a 1999 Arkani-Hamed, Dimopoulos, Dvali and March-Russell paper was wrong (that paper is about neutrino masses); the right paper is "Manyfold universe" (arXiv:hep-ph/9911386, JHEP 12 (2000) 010).
 - **Addendum 4, seeding, torsion snap-back, late waves, a lopsided nucleus.** Inflation drives energy into our side and flattens the waves, which explains a quiet start; stretched space builds torsion and snaps back into the central nucleus; the wheels' buckets re-release it as late waves; the nucleus is amorphous and bulges toward the stronger side. Precedents: Guth 1981; Poplawski 2010 (Einstein-Cartan bounce); reheating (Kofman, Linde and Starobinsky 1994); BICEP/Keck r < 0.036; a negative-time photon experiment (arXiv:2409.03680, no backward signalling). The note itself says the DOIs and arXiv ids still need verification before publication. In this pass the journal records for Guth, Kofman et al. and Poplawski were found on Crossref. The arXiv id for the negative-time photon paper and the BICEP/Keck r < 0.036 figure were not confirmed (the lookups returned nothing usable), so they remain unverified.
 - **Addendum 5, a hollow, breathing nucleus.** See the side story below.
+- **Addendum 6, breathing ratio, flare channel, energy recycling.** The 5.36 ratio may rise and fall; rapid negative inflation on the hidden side might feed gamma-ray flares; lost energy would be taken up by the gravity nucleus ("cosmic atom reuse cycling"). See the side story below. A sky-averaged swing of 2 to 12 times is ruled out by the agreement of Planck 2018 and cluster gas fractions.
 - **Test hooks across the addenda.** Cosmic expansion history (energy inflow), PTA anisotropy and a spectrum feature beyond the SMBH-binary power law, CMB hemispherical asymmetry, the tensor-to-scalar ratio, sterile-neutrino searches.
 - **What was tested.** Only the spectral-shape fits to the NANOGrav free spectrum (PUMP-ECHO, section 8) and the Planck ratio check (WHEEL-RATIO). No addendum has a direct test.
 - **Open.** Whether any of the Addendum 2 to 5 geometry could be constrained by the NANOGrav transverse-polarization search, if at all (open question 10).
@@ -111,6 +112,17 @@ All labelled HYPOTHESIS. The sketch shows a white-light side above and "our side
 - **Chance level.** About 4.1 percent per unit for a number to land in 5 to 5.5 if it is log-uniform, about 19 percent if five common units are allowed. No mechanism connects them. Labelled a coincidence test, not evidence.
 - **Plan.** Joseph plans more addenda for a later publication.
 
+### Side story: Addendum 6, a breathing ratio, a flare channel, and energy recycling
+
+- **The idea (Dec 5, 1:16 PM PT).** "That 5.36 times larger may increase and decrease like the waves and atom rings wheels." Because the gravity nucleus sits mostly on the hidden side, that side is more powerful, and the nucleus may be lopsided and hollow at times, the hidden side "could rapid negative inflate," enlarging the 5.36 ratio by maybe 2, 3, 4, 8 or 12, and also decreasing it. This "could also account for the gamma bursts from black holes especially the big center ones." "The burst is the build up from the rapid negative inflation forcing thru," with "a super massive amount of energy" lost into our side and "probably grabbed by the gravity nucleus. Almost like cosmic atom reuse cycling." He also noted that 5.32 is 0.04 below 5.36 (the 0.7 sigma already stated).
+- **Which nucleus.** The same gravity nucleus at the atom cross as in Addendum 5, between the bright side and our dark side, not the per-side cores.
+- **Constraint, from published numbers (not a new limit of our own).** Planck 2018 VI (CMB, z about 1090): Omega_c h^2 = 0.1200 +/- 0.0012, Omega_b h^2 = 0.02237 +/- 0.00015, ratio 5.364 +/- 0.065, Omega_b / Omega_m = 0.156. Mantz et al., MNRAS 440, 2077 (2014), doi:10.1093/mnras/stu368, from five relaxed clusters at z < 0.16: h^{3/2} Omega_b / Omega_m = 0.089 +/- 0.012, and with a local Hubble prior Omega_b / Omega_m = 0.14 +/- 0.02, consistent with Planck at 1 sigma. BBN prior used there, from Cooke et al., ApJ 781, 31 (2014), doi:10.1088/0004-637X/781/1/31: Omega_b h^2 = 0.02202 +/- 0.00045, in agreement with Planck's 0.02237 +/- 0.00015 (this checks the baryon density, not the dark-to-baryon ratio). A persistent sky-averaged factor-of-2 change would move Omega_b / Omega_m from about 0.16 to about 0.085, outside 0.14 +/- 0.02; factors 3, 4, 8 and 12 move it further. Sky-averaged, slowly varying swings of 2 to 12 times are therefore ruled out. Fast or local oscillations that average out can still survive. No joint likelihood was run, so a numerical bound on the residual amplitude is a proposed test, not a derived limit.
+- **Gamma bursts, with a correction.** Long GRBs come from massive-star collapse (Woosley and Bloom, ARAA 44, 507, 2006, doi:10.1146/annurev.astro.43.072103.150558). Short GRBs come from neutron-star mergers, confirmed by GW170817 / GRB 170817A (Abbott et al., ApJL 848, L13, 2017, doi:10.3847/2041-8213/aa920c). An extra channel could hide in supermassive-black-hole flares and jets, and in the Fermi bubbles (Su, Slatyer and Finkbeiner, ApJ 724, 1044, 2010, doi:10.1088/0004-637X/724/2/1044). Test hook: a flare excess from galactic-centre supermassive black holes not explained by accretion. No rate is assumed, and no test of this hook has been run.
+- **Precedents, not confirmation.** Interacting dark-energy and dark-matter models (Wang, Abdalla, Atrio-Barandela and Pavon, Rep. Prog. Phys. 79, 096901, 2016, doi:10.1088/0034-4885/79/9/096901). Penrose's conformal cyclic cosmology (AIP Conf. Proc., pp. 233-243, 2012, doi:10.1063/1.4727997); a search for the predicted CMB rings is already a null in this folder (p global 0.987).
+- **Status.** HYPOTHESIS. The factors 2, 3, 4, 8 and 12 are suggested examples, not measurements.
+
+
+
 ## 8. `SCIENCE-NOTES-DEC4-5.md`: the 21 ideas, the tests, the limits
 
 - **What it is.** The collection of what came out of the Dec 4 afternoon and evening and the overnight runs into Dec 5. Section 1: 21 ideas (H1 to H21), each with a precedent and a test hook. Section 2: tests actually run. Section 3: rule-outs against published limits. Section 4: 11 open questions. Section 5: corrections. Sections 6 and 7: scope and where things are.
@@ -127,18 +139,89 @@ All labelled HYPOTHESIS. The sketch shows a white-light side above and "our side
 
 - **What it is.** Two short posts and an attachment note. It has **not** been posted and goes out only when Joseph presses Post.
 - **Why.** To invite a reviewer to listen and to say, in public, that the result is a null.
-- **Text.** Post 1 (229 characters): "A public sonification: published frequencies, played as music, with a pre-registered focus test. After look-elsewhere correction we have no hidden-sector survivors. That is not a breakthrough. Listen: PUBLIC-COMPOSE-EQUATION.mp3." Post 2 points to the forward and inverse tracks, the musical equation and the note pool, recommends headphones and says "No new-physics claim." The attachment is `PUBLIC-COMPOSE-EQUATION.mp3`; a 1080 x 1080 video version exists but is not in this folder.
-- **A wording flag for Joseph.** The phrase "no hidden-sector survivors" is broader than what the song's own tests measure. `PUBLIC-METHOD.md` says those checks are "not a search for a hidden force". The hidden-sector bounds are in the atlas and the modules, not in the song test. A closer wording is "no survivors in the pre-registered focus test". The draft was left unchanged because the post is Joseph's.
+- **Text.** Post 1 (248 characters): "A public sonification: published frequencies, played as music, with a pre-registered focus test. After look-elsewhere correction we have no survivors in the pre-registered focus test. That is not a breakthrough. Listen: PUBLIC-COMPOSE-EQUATION.mp3." Post 2 points to the forward and inverse tracks, the musical equation and the note pool, recommends headphones and says "No new-physics claim." The attachment is `PUBLIC-COMPOSE-EQUATION.mp3`; a 1080 x 1080 video version exists but is not in this folder.
+- **Wording.** Joseph approved, at 1:19 PM PT, replacing "no hidden-sector survivors" with "no survivors in the pre-registered focus test," because the song tests are not a search for a hidden force (`PUBLIC-METHOD.md`). The hidden-sector bounds stay in the atlas and the modules. The draft has been updated in this folder and has not been posted.
 
-## 10. All open hypotheses and questions in one place
+
+## 10. Noise, leftovers and honesty
+
+A plain list of every noise floor, leftover, near-miss, withdrawn result, miss, control that could not be told apart, small-sample caveat and unverified citation in this folder. The song-and-dent items also appear, with the same numbers, in `../music/SONG-GUIDE.md`. Nothing in this list is a detection.
+
+### Noise floors
+
+- Quantization, 16-bit: budget rms about 8.6e-6 of full scale (LSB / sqrt(6)) at a peak of -3 dBFS. Measured compose residual rms 8.808883434393506e-06 against mix rms 0.08496232577808426 (about 80 dB down).
+- Float64 numerical rounding, far below quantization. Exact invert cancellation: -275.65 dB in the audio buffer, -632.09 dB on the focus grid.
+- Sampling 44,100 Hz (Moon track 22.05 kHz). Thermal / Johnson and room noise were not added to the digital files (thermal is listed only for a future lab readout).
+- Hann-window leakage, folded into the independent-bin count (n/4) and the injection-recovery curve.
+- Look-elsewhere, song tests: z 7.0515 / 324,000 trials; 7.0261 / 270,000; 6.9545 / 162,000; residual search 7.1502 / 661,500. Whole-run table: 15,063 trials (plus a separate 360,000-bin axion-like family), local z 5.22 for 3-sigma global and 6.61 for 5-sigma global (5.79 and 7.07 with that family).
+- Field-model background mean intensity at 8 m: 43.226907.
+- Replication-B public upper limits: full-length recovery of a steady sine at about 0.064 sigma (about -125 dBFS peak) in about 75 to 88 percent of cases; block-level 0.29 to 0.54 sigma (-106 to -112 dBFS).
+- Bench-twin assumed inputs: leak drift 1e-3, room noise -59 dB, repeatability 1 to 3 percent. Twin minimum-detectable values could move by about 3 times either way. Home-rig limits sit 2 to 23 orders of magnitude short of existing bounds for several of the what-ifs.
+- Atlas calibration floors, for comparison, not as new limits: ALPS I twin 2.905e-07 against a digitised 2.911e-7 (ratio 0.998; shape within [0.975, 1.046] over 0.105 to 0.66 meV; not reproduced above about 0.7 meV). Eot-Wash 2020 crosses alpha = 1 at 38.6 um (text 38.6). LZ minimum 2.18e-48 at 40 GeV against 2.2e-48.
+
+### Leftovers and near-miss candidates, and their fate
+
+- Residual line search: 4,123 flags, all explained as a Gaussian threshold on exponential periodogram bins plus 16-bit rounding; dither re-test; full-mix residual clean. Injections recovered 8 of 8 at SNR 0.25 to 8.
+- Odd-feature finder: 5 flags, 0 unexplained.
+- Replication B: 0 new candidates. Two sample-entropy cells failed confirmation (p = 0.18, 0.08). An earlier "-596 dB" label could not be reproduced in 0 of 288 formula combinations.
+- Forward plus inverse excursion: max displacement 3.1108 m, annular fraction 0.125, z = -1.119, did not survive the threshold 7.0515.
+- The 72 Hz exact cancellation was kept as a deliberate still-point stem.
+- Local dark-energy kernel intervals that exclude zero ([0.02, 0.08], [0.0364, 0.153], [0.015, 0.09]) are disfavoured on BIC (dBIC +5.3 to +5.5); a shifted or shuffled-history null gives p = 0.22. Not evidence after look-elsewhere correction.
+- BOUNCE low-ell cutoff: dchi2 10.47, p global about 0.001 with an approximate likelihood; free-amplitude p 0.01. "Not evidence across 15,063 trials."
+- Celestial line-up of quakes: best local p 0.0042 over 42 trials, global about 0.18.
+- WAVE-RIDE photon periodicity: p global 0.040 (50-500 Hz) and 0.080 (100-500 Hz).
+- Surprise-combo list: empty. No hybrid beats both of its parts after the BIC penalty and look-elsewhere correction (all p global = 1).
+- WHEEL-RATIO: an 85/15 split is 4.7 sigma from Planck's 5.36 +/- 0.06; a 3:1 split is 37 sigma away. That is a comparison with Planck, not a new measurement.
+
+### Withdrawn artefacts and pipeline failures
+
+- Dent-region cup fit r1: a drive depth of z about -29 was an artefact of residual-weighted resampling and was withdrawn. r2, the fair test, has 0 survivors; dent-wide z = -0.9496, r^2 = 0.000295.
+- A circular "outside" proxy was voided and replaced (0 flags).
+- A one-dimensional shuffle that still focused was replaced by a 3D wave-vector shuffle.
+- A truncating 16-bit quantizer was replaced by rounding with dither.
+- A first droplet test used the wrong template and was withdrawn.
+- An early permutation version of SPLIT-TIMING was void (p-floor above threshold).
+- The first ring-condensate twin missed the published frequency ratio by 35 percent before a sound-speed fix; the later twin matches the Mathieu formula to 1.0000.
+- MOON-SONG line detector: the first rule failed on 6 of 8 nulls; the replacement still false-flags 3 of 8, so no line claims are made.
+- DENT-SEESAW hybrid blind test recovered only 1 of 6 injections (threshold too strict), reported as a pipeline failure.
+- PPTA DR3 is flagged UNCALIBRATED (fixed-slope about 1.5 sigma off; 60-bin fit fails) and is used for no claim.
+- A DARK-GEARS citation of published interacting-dark-energy numbers was attributed to the wrong paper and is unresolved; those numbers are not to be cited until the source is found.
+- Addendum 3 first cited the wrong 1999 paper for dark matter on a parallel brane; the corrected citation is "Manyfold universe", arXiv:hep-ph/9911386.
+
+### Misses, and controls that could not be told apart
+
+- BAO rewind: injected +50 percent sphere not recovered, z = 1.8 at the true centre. Real BOSS reconstruction pending.
+- Golden-angle and rational-angle wave-vector sets: identical printed numbers (mean displacement 0.30 m, peak intensity 1,284.9653).
+- On the primary surround grid, a 10 K detune and an out-of-phase gate also left the peak at mean 0.30 m, max 0.48 m.
+- PUMP-ECHO: a free-slope power law is preferred; broken, peaked and blue-tilted alternatives have dBIC +2.58 to +4.88.
+- MIRROR-STARS X-ray cross-match: 0 and 0 matches (controls 0.17 per set).
+- SHADOW-GRAVITON mixing unconstrained at 95 percent; a self-acceleration fit is strongly disfavoured (dBIC +381) under an approximate background.
+- Real-data legs still pending: GRACE-FO (login), BOSS reconstruction, NANOGrav pair correlations.
+
+### Small-sample caveats
+
+- Golden anti-lock table: 8 releases per row; the all-phi arm was the most lock-prone (mean fractional miss 0.245), contrary to the idea.
+- Dent-region day/night tags were stand-ins from the point index, not measured conditions.
+- The 12-second solos decode near 0 dBFS, not -3 dBFS.
+- BAO + approximate CMB prefers w0-wa at 2.1 sigma against DESI's own 3.1 sigma; ours is an approximation, not a replication.
+- Lock-in slopes of -0.53 and -0.49 assume a 1/f knee of 0.05 Hz, which has not been measured.
+
+### Unverified citations and two derivations
+
+- Addendum 4: arXiv:2409.03680 and BICEP/Keck r < 0.036 were not confirmed in this pass.
+- Two Perseus derivations, about 1 percent apart; the track uses the press-release arithmetic.
+- The AIP proceedings record for Penrose 2012 (doi:10.1063/1.4727997) was verified on Crossref, including the page range 233-243; the volume number was not present in that record and is not invented here.
+
+## 11. All open hypotheses and questions in one place
 
 1. The dent as a space bend (H5): only a template fit on leftovers and an analog tank exist; no measurement.
 2. The hidden or mirror family (H8): bounded by Planck extra radiation, ALPS, cluster scattering; a neutral, compact or screened mirror matter is not excluded.
 3. Late waves and the breathing nucleus (H10 and Addenda 4 and 5): no feature beyond the SMBH-binary power law was preferred; a sky-uniform periodic modulation was not searched.
 4. The hidden-to-ours ratio (Addendum 3 and its side note): 5.364 +/- 0.065 from Planck; the solar link is a coincidence test.
-5. Interacting dark energy (H11): local intervals exclude zero, global corrected significance does not.
-6. Cyclic or bounce models (H9): a low-ell cutoff, p 0.001 uncorrected.
-7. Time reflection and negative time (H2, Addendum 4): no backward signalling is allowed in either precedent.
-8. What a physical rig would show (song, dent): the bench twins give minimum detectable levels only; no rig has been built.
+5. A breathing ratio and a flare channel (Addendum 6): sky-averaged swings of 2 to 12 times are ruled out by Planck vs Mantz et al. 2014; a fast or local oscillation, and a flare excess not explained by accretion, remain untested.
+6. Interacting dark energy (H11): local intervals exclude zero, global corrected significance does not.
+7. Cyclic or bounce models (H9): a low-ell cutoff, p 0.001 uncorrected.
+8. Time reflection and negative time (H2, Addendum 4): no backward signalling is allowed in either precedent.
+9. What a physical rig would show (song, dent): the bench twins give minimum detectable levels only; no rig has been built.
 
 Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot).

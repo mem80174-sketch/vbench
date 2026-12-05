@@ -108,3 +108,39 @@ The solar link, stated plainly: the Sun's five-minute oscillation is a frequency
 Coincidence test (to be done properly): a number landing between 5 and 5.5 in one unit has chance log10(5.5 / 5) = 4.1 percent for a log-uniform quantity, and about 19 percent if five common units (seconds, minutes, hours, days, years) are each allowed a try. That is before counting how many other quantities could have been compared. No physical mechanism ties the solar mode to the dark-to-ordinary ratio, so any match is labelled a COINCIDENCE TEST, not evidence.
 
 Status: labeled hypothesis. More addenda are planned by Joseph for a later publication of this note.
+
+## Addendum 6 (Dec 5, 2026): breathing ratio, flare channel, energy recycling (HYPOTHESIS)
+
+Idea (Joseph A. Guidetti): the hidden-to-ours ratio of about 5.36 may itself increase and decrease, like the waves, the rings and the wheels. Because the gravity nucleus sits mostly on the hidden side (Addendum 4), that side is the more powerful one (Addendum 3), and the nucleus may be lopsided and at times hollow (Addenda 4 and 5), the hidden side could undergo rapid negative inflation — a quick series of expansions and contractions. That would enlarge the 5.36 ratio by a factor of maybe 2, 3, 4, 8 or 12, and would also decrease it. The same process might account for gamma-ray bursts, especially from large central black holes: the burst would be a build-up from the rapid negative inflation forcing through into our side, so a very large amount of energy would be lost into our dark side and would probably be taken up by the gravity nucleus. Joseph described this as almost like "cosmic atom reuse cycling."
+
+He also noted that his earlier guess of 5.32 is 0.04 below the Planck value 5.36. That difference is the 0.7 sigma already stated in the side note to Addenda 3 and 5.
+
+The factors 2, 3, 4, 8 and 12 are Joseph's suggested examples, not measured values. The whole addendum is a HYPOTHESIS, not a result.
+
+### (a) Constraint: a sky-averaged swing of 2 to 12 times is not allowed
+
+The dark-to-ordinary (cold-dark-matter to baryon) ratio is measured at more than one epoch, and the measurements agree.
+
+- At the CMB (redshift about 1090): Planck 2018 results VI (arXiv:1807.06209, base LCDM, TT,TE,EE+lowE+lensing) gives Omega_c h^2 = 0.1200 +/- 0.0012 and Omega_b h^2 = 0.02237 +/- 0.00015, so Omega_c / Omega_b = 5.364 +/- 0.065. The same chain gives H0 = 67.36 +/- 0.54 km s^{-1} Mpc^{-1} and Omega_m = 0.3153 +/- 0.0073, which implies Omega_b / Omega_m = 0.156.
+- Today, from cluster gas fractions: Mantz, Allen, Morris, Rapetti, Applegate, Kelly, von der Linden and Schmidt, MNRAS 440, 2077-2098 (2014), doi:10.1093/mnras/stu368. From five relaxed clusters at z < 0.16 they obtain h^{3/2} Omega_b / Omega_m = 0.089 +/- 0.012, a combination they describe as insensitive to dark energy. With a local Hubble prior they report Omega_b / Omega_m = 0.14 +/- 0.02, "consistent with the best-fitting ... Planck-only values at the ... 1 sigma level." With that and a BBN prior they report Omega_m = 0.27 +/- 0.04.
+- At BBN (minutes after the start): Mantz et al. adopt the deuterium prior 100 Omega_b h^2 = 2.202 +/- 0.045 from Cooke, Pettini, Jorgenson, Murphy and Steidel, ApJ 781, 31 (2014), doi:10.1088/0004-637X/781/1/31. That is Omega_b h^2 = 0.02202 +/- 0.00045, which agrees with Planck's 0.02237 +/- 0.00015. This is a check on the baryon density itself, not on the dark-to-baryon ratio (dark matter does not enter BBN except through the expansion rate).
+
+A persistent, sky-averaged change of the 5.36 ratio by a factor of 2 would move Omega_b / Omega_m from about 0.16 to about 0.085 (or, for a decrease by two, to about 0.27). That sits well outside Mantz et al.'s published 0.14 +/- 0.02. Factors of 3, 4, 8 and 12 move it further (to about 0.059, 0.045, 0.023 and 0.015). The published agreement between the CMB and the low-redshift clusters therefore rules out sky-averaged, slowly varying swings of 2 to 12 times in the ratio between last scattering and today.
+
+What can still survive is a change that averages out: a fast oscillation, or a local one, whose time- or sky-average still matches 5.36 at both epochs. No joint likelihood of Planck and the cluster sample was run here, so a numerical bound on the allowed residual amplitude (for example "no more than X percent") is not quoted as a new limit. Measuring that amplitude, for a stated period or angular scale, is a proposed test.
+
+### (b) Gamma-ray bursts and a possible extra channel
+
+A correction, kept in the open: the two established classes of gamma-ray bursts are not, as a rule, flares from supermassive black holes.
+
+- Long bursts come from the collapse of massive stars (Woosley and Bloom, Annual Review of Astronomy and Astrophysics 44, 507-556, 2006, doi:10.1146/annurev.astro.43.072103.150558).
+- Short bursts come from neutron-star mergers. That was confirmed by the gravitational-wave event GW170817 and its gamma-ray counterpart GRB 170817A (Abbott et al., ApJL 848, L13, 2017, doi:10.3847/2041-8213/aa920c; the multi-messenger report is ApJL 848, L12, doi:10.3847/2041-8213/aa91c9).
+
+The place an extra channel of the kind described above could hide is in flares and jets from supermassive black holes, and in large-scale structures such as the Fermi bubbles around our own Galactic Centre (Su, Slatyer and Finkbeiner, ApJ 724, 1044-1082, 2010, doi:10.1088/0004-637X/724/2/1044), which those authors discuss as AGN activity or a bipolar Galactic wind. Test hook (to develop; no rate or amplitude is assumed): a flare excess from galactic-centre supermassive black holes that is not explained by accretion.
+
+### (c) Published precedents (not confirmation)
+
+- Energy moving between a dark sector and our side: interacting dark-energy and dark-matter models. Review: Wang, Abdalla, Atrio-Barandela and Pavon, "Dark matter and dark energy interactions: theoretical challenges, cosmological implications and observational signatures", Reports on Progress in Physics 79, 096901 (2016), doi:10.1088/0034-4885/79/9/096901. (A later update by the same authors is Reports on Progress in Physics 87, 036901, 2024, doi:10.1088/1361-6633/ad2527.) The DARK-GEARS module in this folder already fitted an interacting model to public data and did not claim a detection (see `RULED-OUT.md`).
+- Recycling from one cycle to the next: Penrose's conformal cyclic cosmology (Penrose, "The basic ideas of conformal cyclic cosmology", AIP Conference Proceedings, pp. 233-243, 2012, doi:10.1063/1.4727997). A search for the concentric low-variance rings that model was said to predict (Gurzadyan and Penrose, Eur. Phys. J. Plus 128, 22, 2013, doi:10.1140/epjp/i2013-13022-4) is reported as a null in this folder (0 rings below z = -3; deepest z = -2.65; p global 0.987). The recycling theme is the precedent; the ring search is not support for this addendum.
+
+Status: labeled hypothesis, not a result. No new test of Addendum 6 has been run. The already-published agreement of the ratio at the two epochs, collected above, limits the sky-averaged version of the idea.
