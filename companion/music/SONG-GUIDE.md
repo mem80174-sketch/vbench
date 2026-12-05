@@ -133,6 +133,15 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Tests it went through.** BAO-REWIND (look-elsewhere: 6 anisotropy bins, local z for 3-sigma global 3.51).
 - **Results and limits.** An injected +50 percent sphere was **not recovered**: z = 1.8 at the true centre. The residual tails were non-Gaussian. This is a failure of the rewind twin to find a planted signal, reported as such. No finding on real data exists.
 - **Open ideas.** Run the real BOSS reconstruction; test why the planted sphere is missed (smoothing scale, bin size, or the twin itself).
+- **Hold-lever test (sonification design, not a physics measurement).** The hold was raised in five pre-registered steps (offset 0, +1, +1.5, +2, +3 octaves) and in a 36 s lever/fader track where the hold slides up and down and the arms follow. The residual-scan ping cluster (times, count, and, to a fraction of a semitone on average, pitches) stayed fixed. A short-window pitch picker was unstable on two pulses, so the pre-registered formal box is unclear; the scan waveform itself matches the original scan at correlation 0.9999 or above. Write-up: `../science-notes/HOLD-LEVER-TEST.md`. The audio is in this folder as `PUBLIC-BAO-HOLD-*.mp3`.
+
+### 3.6A The hold-lever tracks (`PUBLIC-BAO-HOLD-0-ARMS-UP.mp3` to `PUBLIC-BAO-HOLD-4-ARMS-DOWN-3.mp3`, and `PUBLIC-BAO-HOLD-LEVER-FADER.mp3`)
+
+- **What you hear.** Five 22 s mono steps, and one 36 s lever/fader track, all 128 kb/s. In the original V the hold sits low and the two slides angle up from it. Raising the hold first flattens the arms, then tips them downward. The 36 s track is that seesaw running continuously, two cycles in 32 s, with the same residual-scan chatter in the last 4 s. The scan pings do not ride the arms.
+- **Why they are here.** Joseph asked whether the top-right residual-scan cluster would stay fixed if the hold were raised, and for a lever/fader track in which the hold slides and the arms swing with it, as a sound picture of a pivot with see-sawing arms.
+- **How they were made.** The published mapping was reconstructed (the baseline matches `PUBLIC-BAO-REWIND.mp3` at correlation 1.0, lag 0). Only the hold's frequency scale was changed; the residual-scan formula was not. Offsets and the metric were written down and committed (`2583435`) before any of these files was rendered.
+- **Tests they went through.** The hold-lever test itself (`../science-notes/HOLD-LEVER-TEST.md`).
+- **Results and limits.** The scan is data-tied (it stays fixed while the arms move). This is a sonification design test, not a physics measurement. The pre-registered formal box is unclear because of a few short-window pitch picks and a single-bin hold control; those are limits of the pickers. No claim about the real sky.
 
 ### 3.7 `PUBLIC-STEM-BAO-NOTE.mp3`: the sound-horizon note
 
