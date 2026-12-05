@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vbench"
+version = "0.1.0"
+description = "Calibrate-first digital twins of instruments and data pipelines with four-number (PAPER/WORST/NORMAL/BEST) scoring"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "scipy>=1.9"]
+authors = [{ name = "Joseph A. Guidetti" }]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vbench = ["data/ng15_hd_ceffyl/*.npy", "data/NOTICE.md", "data/alps1_fig5_digitised.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
