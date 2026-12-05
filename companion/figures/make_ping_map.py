@@ -420,7 +420,7 @@ def fig_yinyang():
     ax.text(0.62, -0.78, "WHITE SIDE\nnatural, irregular, coastline-rough\nat every scale (pockets, dead ends)", fontsize=8.5, color="#111", ha="center", fontweight="bold", zorder=9, bbox=dict(fc="#fff", alpha=0.75, lw=0, pad=2))
     ax.set_xlim(-1.05, 1.05); ax.set_ylim(-1.05, 1.05); ax.set_aspect("equal"); ax.axis("off")
     fig.text(0.5, 0.965, "ILLUSTRATION (HYPOTHESIS), not data", ha="center", fontsize=13, color="#ff6b6b", fontweight="bold")
-    fig.text(0.5, 0.012, "Interlocking halves. Three coloured strands = proposed double/triple entanglement links, nucleus to cores.\nOur side: web filamentary on small scales, homogeneous above about 70-100 h^-1 Mpc (Scrimgeour et al. 2012).\nWhite side: coastline-like roughness at every scale (Mandelbrot 1967).\n" + CREDIT, ha="center", fontsize=6.8, color="#9aa0aa")
+    fig.text(0.5, 0.012, "Interlocking halves. Three coloured strands = proposed double/triple entanglement links, nucleus to cores.\nOur side: web filamentary on small scales, homogeneous above about 70-80 h^-1 Mpc (Scrimgeour et al. 2012: 71+-8 to 81+-5).\nWhite side: coastline-like roughness at every scale (Mandelbrot 1967).\n" + CREDIT, ha="center", fontsize=6.8, color="#9aa0aa")
     fig.savefig(os.path.join(HERE, "illustration-interlocking-sides.png"), dpi=150, bbox_inches=None); plt.close(fig)
 
 if __name__ == "__main__":

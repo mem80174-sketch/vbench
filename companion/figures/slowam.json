@@ -1,0 +1,286 @@
+{
+ "PUBLIC-BAO-REWIND": {
+  "dur_s": 22.0,
+  "slowAM_peak_Hz": 0.07,
+  "slowAM_depth_pct": 28.9,
+  "low_lines": [
+   [
+    140.8,
+    0.0
+   ],
+   [
+    72.9,
+    -1.0
+   ],
+   [
+    147.6,
+    -1.2
+   ]
+  ],
+  "floor_dB_below_peak": -58.1,
+  "flat": null
+ },
+ "PUBLIC-CHORD": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.101,
+  "slowAM_depth_pct": 100.1,
+  "low_lines": [
+   [
+    125.3,
+    0.0
+   ],
+   [
+    93.1,
+    -0.0
+   ],
+   [
+    114.4,
+    -2.5
+   ]
+  ],
+  "floor_dB_below_peak": -135.2,
+  "flat": null
+ },
+ "PUBLIC-CHORD-FIBNEG": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.099,
+  "slowAM_depth_pct": 100.4,
+  "low_lines": [
+   [
+    55.0,
+    0.0
+   ],
+   [
+    89.0,
+    -6.8
+   ],
+   [
+    144.0,
+    -9.5
+   ]
+  ],
+  "floor_dB_below_peak": -136.0,
+  "flat": null
+ },
+ "PUBLIC-COMPOSE-EQUATION": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.998,
+  "slowAM_depth_pct": 18.1,
+  "low_lines": [
+   [
+    15.0,
+    -0.0
+   ],
+   [
+    143.9,
+    -4.3
+   ],
+   [
+    88.9,
+    -4.8
+   ]
+  ],
+  "floor_dB_below_peak": -67.8,
+  "flat": null
+ },
+ "PUBLIC-COMPOSE-EQUATION-INVERSE": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.998,
+  "slowAM_depth_pct": 18.1,
+  "low_lines": [
+   [
+    15.0,
+    -0.0
+   ],
+   [
+    143.9,
+    -4.3
+   ],
+   [
+    88.9,
+    -4.8
+   ]
+  ],
+  "floor_dB_below_peak": -67.8,
+  "flat": null
+ },
+ "PUBLIC-FORWARD-INVERSE": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.101,
+  "slowAM_depth_pct": 100.1,
+  "low_lines": [
+   [
+    125.3,
+    0.0
+   ],
+   [
+    93.1,
+    -0.2
+   ],
+   [
+    114.4,
+    -39.8
+   ]
+  ],
+  "floor_dB_below_peak": -137.5,
+  "flat": null
+ },
+ "PUBLIC-FORWARD-INVERSE-FIBNEG": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.128,
+  "slowAM_depth_pct": 31.6,
+  "low_lines": [
+   [
+    125.3,
+    0.0
+   ],
+   [
+    93.1,
+    -0.2
+   ],
+   [
+    89.0,
+    -1.6
+   ]
+  ],
+  "floor_dB_below_peak": -124.9,
+  "flat": null
+ },
+ "PUBLIC-STEM-BAO-NOTE": {
+  "dur_s": 6.0,
+  "slowAM_peak_Hz": 0.256,
+  "slowAM_depth_pct": 13.0,
+  "low_lines": [],
+  "floor_dB_below_peak": -106.8,
+  "flat": null
+ },
+ "PUBLIC-STEM-BIG-SMALL-12s": {
+  "dur_s": 12.0,
+  "slowAM_peak_Hz": 0.995,
+  "slowAM_depth_pct": 34.3,
+  "low_lines": [],
+  "floor_dB_below_peak": -90.7,
+  "flat": null
+ },
+ "PUBLIC-STEM-BUBBLES-12s": {
+  "dur_s": 12.0,
+  "slowAM_peak_Hz": 0.128,
+  "slowAM_depth_pct": 32.0,
+  "low_lines": [
+   [
+    141.0,
+    0.0
+   ],
+   [
+    55.2,
+    -18.9
+   ],
+   [
+    53.4,
+    -21.9
+   ]
+  ],
+  "floor_dB_below_peak": -90.5,
+  "flat": null
+ },
+ "PUBLIC-STEM-ELEMENT-CHORD-12s": {
+  "dur_s": 12.0,
+  "slowAM_peak_Hz": 0.128,
+  "slowAM_depth_pct": 1.3,
+  "low_lines": [],
+  "floor_dB_below_peak": -106.3,
+  "flat": null
+ },
+ "PUBLIC-STEM-HARMONICA-12s": {
+  "dur_s": 12.0,
+  "slowAM_peak_Hz": 0.25,
+  "slowAM_depth_pct": 10.3,
+  "low_lines": [
+   [
+    139.9,
+    -8.8
+   ],
+   [
+    104.8,
+    -10.8
+   ],
+   [
+    116.4,
+    -11.1
+   ]
+  ],
+  "floor_dB_below_peak": -81.3,
+  "flat": null
+ },
+ "PUBLIC-STEM-MIST-12s": {
+  "dur_s": 12.0,
+  "slowAM_peak_Hz": 0.543,
+  "slowAM_depth_pct": 2.1,
+  "low_lines": [],
+  "floor_dB_below_peak": -46.4,
+  "flat": null
+ },
+ "PUBLIC-SYMPHONY": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.101,
+  "slowAM_depth_pct": 98.5,
+  "low_lines": [
+   [
+    93.1,
+    0.0
+   ],
+   [
+    125.3,
+    -2.2
+   ],
+   [
+    119.8,
+    -5.6
+   ]
+  ],
+  "floor_dB_below_peak": -133.5,
+  "flat": null
+ },
+ "PUBLIC-SYMPHONY-FIBNEG": {
+  "dur_s": 60.0,
+  "slowAM_peak_Hz": 0.13,
+  "slowAM_depth_pct": 41.8,
+  "low_lines": [
+   [
+    89.0,
+    0.0
+   ],
+   [
+    55.0,
+    -1.2
+   ],
+   [
+    144.0,
+    -3.2
+   ]
+  ],
+  "floor_dB_below_peak": -125.9,
+  "flat": null
+ },
+ "PUBLIC-TRACK-MOON-SONG": {
+  "dur_s": 20.0,
+  "slowAM_peak_Hz": 0.079,
+  "slowAM_depth_pct": 110.6,
+  "low_lines": [
+   [
+    121.9,
+    0.0
+   ],
+   [
+    108.6,
+    -1.0
+   ],
+   [
+    142.0,
+    -1.7
+   ]
+  ],
+  "floor_dB_below_peak": -40.6,
+  "flat": null
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "PUBLIC-BAO-REWIND": {
+  "oblique_share_of_strong_ridge_pixels": 0.0038477694698815425,
+  "strong_ridge_pixels": 59515,
+  "times_high_oblique_s": [
+   9.218321995464853,
+   9.264761904761906
+  ]
+ },
+ "PUBLIC-CHORD": {
+  "oblique_share_of_strong_ridge_pixels": 0.07906331528378772,
+  "strong_ridge_pixels": 126873,
+  "times_high_oblique_s": [
+   0.44117913832199546,
+   10.216780045351475,
+   40.37950113378685
+  ]
+ },
+ "PUBLIC-CHORD-FIBNEG": {
+  "oblique_share_of_strong_ridge_pixels": 0.06977820474163622,
+  "strong_ridge_pixels": 142609,
+  "times_high_oblique_s": [
+   0.30185941043083897,
+   10.402539682539683,
+   39.75256235827665,
+   40.35628117913832,
+   50.31764172335601
+  ]
+ },
+ "PUBLIC-COMPOSE-EQUATION": {
+  "oblique_share_of_strong_ridge_pixels": 0.0014462442150231399,
+  "strong_ridge_pixels": 134832,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-COMPOSE-EQUATION-INVERSE": {
+  "oblique_share_of_strong_ridge_pixels": 0.0014462442150231399,
+  "strong_ridge_pixels": 134832,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-FORWARD-INVERSE": {
+  "oblique_share_of_strong_ridge_pixels": 0.09769109911879227,
+  "strong_ridge_pixels": 146390,
+  "times_high_oblique_s": [
+   0.2786394557823129,
+   0.4179591836734694,
+   0.557278911564626,
+   9.589841269841271,
+   9.729160997732427
+  ]
+ },
+ "PUBLIC-FORWARD-INVERSE-FIBNEG": {
+  "oblique_share_of_strong_ridge_pixels": 0.013231374539916234,
+  "strong_ridge_pixels": 157580,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-STEM-BAO-NOTE": {
+  "oblique_share_of_strong_ridge_pixels": 0.000802716887928373,
+  "strong_ridge_pixels": 16195,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-STEM-BIG-SMALL-12s": {
+  "oblique_share_of_strong_ridge_pixels": 0.00027105780307650607,
+  "strong_ridge_pixels": 29514,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-STEM-BUBBLES-12s": {
+  "oblique_share_of_strong_ridge_pixels": 0.02098305954825462,
+  "strong_ridge_pixels": 31168,
+  "times_high_oblique_s": [
+   2.739954648526077,
+   2.763174603174603,
+   2.786394557823129,
+   2.809614512471655,
+   3.1811337868480725
+  ]
+ },
+ "PUBLIC-STEM-ELEMENT-CHORD-12s": {
+  "oblique_share_of_strong_ridge_pixels": 0.0024950555301993,
+  "strong_ridge_pixels": 32865,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-STEM-HARMONICA-12s": {
+  "oblique_share_of_strong_ridge_pixels": 6.6124446207763e-05,
+  "strong_ridge_pixels": 30246,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-STEM-MIST-12s": {
+  "oblique_share_of_strong_ridge_pixels": 0.025317031044043453,
+  "strong_ridge_pixels": 22001,
+  "times_high_oblique_s": [
+   1.9504761904761905,
+   1.9736961451247166,
+   3.413333333333333,
+   4.574331065759637,
+   5.61922902494331
+  ]
+ },
+ "PUBLIC-SYMPHONY": {
+  "oblique_share_of_strong_ridge_pixels": 0.006951127526204906,
+  "strong_ridge_pixels": 153788,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-SYMPHONY-FIBNEG": {
+  "oblique_share_of_strong_ridge_pixels": 0.003993807646775684,
+  "strong_ridge_pixels": 153738,
+  "times_high_oblique_s": []
+ },
+ "PUBLIC-TRACK-MOON-SONG": {
+  "oblique_share_of_strong_ridge_pixels": 0.008255465844144062,
+  "strong_ridge_pixels": 22046,
+  "times_high_oblique_s": []
+ }
+}

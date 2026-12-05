@@ -79,7 +79,7 @@ Each section says what the item is, why it was made, how, what the tests found (
 - **Gaps (stated, not hidden).** The MICROSCOPE 2022 final-data curve, a universal-alpha LLR curve, the ALPS II prospects line and MAGIS-100/AION curves are missing; the MICROSCOPE curve is the 2018 first-results curve.
 - **Open.** Whether the derived rows (mirror counts, wheel ratio, ghost-pass) should come out of the atlas altogether (open question 8).
 
-## 7. `WHEEL-PORTAL-SKETCH-NOTE.md`: the sketch and its six addenda
+## 7. `WHEEL-PORTAL-SKETCH-NOTE.md`: the sketch and its seven addenda
 
 All labelled HYPOTHESIS. The sketch shows a white-light side above and "our side" below, a wavy surface labelled spacetime between them, paired bucket water wheels dipping through it, and the note "they run cross perpendicular like waves thru rings".
 
@@ -90,6 +90,7 @@ All labelled HYPOTHESIS. The sketch shows a white-light side above and "our side
 - **Addendum 4, seeding, torsion snap-back, late waves, a lopsided nucleus.** Inflation drives energy into our side and flattens the waves, which explains a quiet start; stretched space builds torsion and snaps back into the central nucleus; the wheels' buckets re-release it as late waves; the nucleus is amorphous and bulges toward the stronger side. Precedents: Guth 1981; Poplawski 2010 (Einstein-Cartan bounce); reheating (Kofman, Linde and Starobinsky 1994); BICEP/Keck r < 0.036; a negative-time photon experiment (arXiv:2409.03680, no backward signalling). The note itself says the DOIs and arXiv ids still need verification before publication. In this pass the journal records for Guth, Kofman et al. and Poplawski were found on Crossref. The arXiv id for the negative-time photon paper and the BICEP/Keck r < 0.036 figure were not confirmed (the lookups returned nothing usable), so they remain unverified.
 - **Addendum 5, a hollow, breathing nucleus.** See the side story below.
 - **Addendum 6, breathing ratio, flare channel, energy recycling.** The 5.36 ratio may rise and fall; rapid negative inflation on the hidden side might feed gamma-ray flares; lost energy would be taken up by the gravity nucleus ("cosmic atom reuse cycling"). See the side story below. A sky-averaged swing of 2 to 12 times is ruled out by the agreement of Planck 2018 and cluster gas fractions.
+- **Addendum 7, the white side.** Rounding residuals and negatives feed the white side; "two negatives make a positive"; inverse nucleosynthesis; a white-side breakdown table checked against N_eff, BBN, T'/T, the Bullet Cluster and Mantz 2014; ER=EPR for the gravity nucleus; a fractal-coastline white side against our homogeneity scale. See the side story below.
 - **Test hooks across the addenda.** Cosmic expansion history (energy inflow), PTA anisotropy and a spectrum feature beyond the SMBH-binary power law, CMB hemispherical asymmetry, the tensor-to-scalar ratio, sterile-neutrino searches.
 - **What was tested.** Only the spectral-shape fits to the NANOGrav free spectrum (PUMP-ECHO, section 8) and the Planck ratio check (WHEEL-RATIO). No addendum has a direct test.
 - **Open.** Whether any of the Addendum 2 to 5 geometry could be constrained by the NANOGrav transverse-polarization search, if at all (open question 10).
@@ -121,6 +122,28 @@ All labelled HYPOTHESIS. The sketch shows a white-light side above and "our side
 - **Precedents, not confirmation.** Interacting dark-energy and dark-matter models (Wang, Abdalla, Atrio-Barandela and Pavon, Rep. Prog. Phys. 79, 096901, 2016, doi:10.1088/0034-4885/79/9/096901). Penrose's conformal cyclic cosmology (AIP Conf. Proc., pp. 233-243, 2012, doi:10.1063/1.4727997); a search for the predicted CMB rings is already a null in this folder (p global 0.987).
 - **Status.** HYPOTHESIS. The factors 2, 3, 4, 8 and 12 are suggested examples, not measurements.
 
+
+### Side story: Addendum 7, the white side, its size, its energy and its shape
+
+All HYPOTHESIS. Numbers marked [computed] were calculated for this guide from the quoted inputs; [code] numbers come from the song code and the mp3 files.
+
+- **The budget, corrected.** Planck 2018 (doi:10.1051/0004-6361/201833910): ordinary matter about 4.9%, dark matter about 26.4% (earlier rounded to 26.5%), dark energy about 68.5%. Dark matter plus dark energy is the **dark family**, about 95% (94.9%), against ordinary matter at 4.9%. It is not "95% dark matter". No earlier public sentence had said that.
+- **Rounding, fractions and negatives [code].** 25 voices miss the nearest piano note by a mean of 30.0 cents (rms 33.4, max 48.6; 15 positive, +393.3 cents; 10 negative, -356.9; net +36.4). The Fibonacci conjugate arm shrinks from -0.414 to 0.0005 cents. 52.9% of the BAO residual slice is negative. They have no conversion to energy density, so they give the idea inputs, not a prediction.
+- **Two negatives make a positive [computed].** Adding magnitudes instead of signed values gives 20.6 times the signed net for the ET residuals and 3.6 times for the voice polarities. The only size Planck allows for a gravitating white side is a ceiling: at most 5.36 times our ordinary matter.
+- **Inverse nucleosynthesis.** Reverse fusion and fission absorb energy (photodisintegration of iron costs about 124.4 MeV, Bethe 1990). The cap is 8.79 MeV per nucleon, 0.94% of rest-mass energy, at most about 0.25% of the total if the white side is 26.4%, against 68.5% dark energy. So it cannot power the whole dark family; a small exchange term is not excluded. Negative energy and the Dirac sea are history only; energy must balance between sectors.
+- **White-side breakdown (percent of total as seen from our side).**
+
+| Version | Fractions | N_eff (2.99 +/- 0.17) | BBN and T'/T | Bullet sigma/m | Mantz 2014 | Verdict |
+|---|---|---|---|---|---|---|
+| 1. Mirror swap | ours: ordinary 4.9, dark matter 26.4; white: ordinary 26.4 (5.36x), "dark" 4.9; dark energy 68.5 shared | exact copy at T'/T = 1: Delta N_eff 6.14 (BBN), about 7.4 (CMB) | needs x below 0.7 (BBN), about 0.44 (Planck N_eff), 0.30 (CMB + LSS) | hard-sphere atoms about 5.3e7 cm2/g against < 1.25 (68%) and < 0.47 (95%) | 0.157 vs 0.161 +/- 0.022: passes | ruled out at T'/T = 1; cold version strained |
+| 2. Asymmetric mirror (beta 1 to 5) | white ordinary 4.9 to 24.6; remaining cold dark matter 21.5 to 1.8; dark energy 68.5 | Delta N_eff 6.14 x^4 (BBN), 7.45 x^4 (CMB): 0.05 and 0.06 at x = 0.3 | passes below x about 0.3 | strained for beta of several | passes | passes four, strained on the Bullet Cluster |
+| 3. Larger white side, two negatives make a positive | not derivable; ceiling 26.4 | n/a | n/a | n/a | n/a | no prediction as stated |
+| 4. Inverse nucleosynthesis | at most 0.25% of total | would show in N_eff and helium if dumped before BBN | n/a | n/a | n/a | ruled out as the whole energy source; a small exchange term is not excluded |
+
+- **ER = EPR.** Maldacena and Susskind (2013, doi:10.1002/prop.201300020, arXiv:1306.0533): entangled black holes are joined by an Einstein-Rosen bridge. The gravity nucleus linked to two or more cores is an extension of that idea; no observable is known, and no signal can pass. What would count: a correlation between signals that should be causally independent, after counting every comparison.
+- **Coastline against homogeneity.** Mandelbrot 1967 (Science 156, 636). Scrimgeour et al. 2012 (MNRAS 425, 116): our galaxy distribution reaches fractal dimension 3 (within 1%) above 71 +/- 8, 70 +/- 5, 81 +/- 5 and 75 +/- 4 h^-1 Mpc in four redshift slices, and a dimension below 2.97 is excluded from about 80 to 300 h^-1 Mpc at 99.99%. The 70 to 100 in the request is 70 to 81 in the paper. The white side would stay rough at all scales; if its matter gravitates, the measured matter distribution already limits that.
+- **Illustration.** `../figures/illustration-interlocking-sides.png` (labelled illustration, HYPOTHESIS): interlocking halves with the gravity nucleus at the centre and three entanglement strands to the cores.
+- **Status.** HYPOTHESIS. Only arithmetic and published-limit checks were done.
 
 
 ## 8. `SCIENCE-NOTES-DEC4-5.md`: the 21 ideas, the tests, the limits
@@ -222,6 +245,7 @@ A plain list of every noise floor, leftover, near-miss, withdrawn result, miss, 
 6. Interacting dark energy (H11): local intervals exclude zero, global corrected significance does not.
 7. Cyclic or bounce models (H9): a low-ell cutoff, p 0.001 uncorrected.
 8. Time reflection and negative time (H2, Addendum 4): no backward signalling is allowed in either precedent.
-9. What a physical rig would show (song, dent): the bench twins give minimum detectable levels only; no rig has been built.
+9. The white side's size, energy and shape (Addendum 7): only a ceiling (5.36 times our ordinary matter) and an energy cap (at most about 0.25% of the total from inverse nucleosynthesis) exist; a cold mirror version passes N_eff, BBN, T'/T and Mantz but is strained by the Bullet Cluster; the nucleus entanglement and the coastline contrast have no observable yet.
+10. What a physical rig would show (song, dent): the bench twins give minimum detectable levels only; no rig has been built.
 
 Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot).
