@@ -6,7 +6,7 @@ Credit: Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot).
 
 ## What this is, and what it is not
 
-This is a **twin**, not a measurement. It tells us the smallest per-split energy shortfall (epsilon) that a laboratory calorimeter with the published noise could catch, and how many cycles that takes. It does **not** tell us whether nature does anything of the kind. No rig exists, no data were taken, and nothing here is a detection of the "Feeding the other side" hypothesis of Addendum 9(f). The hypothesis stays a HYPOTHESIS.
+This is a **twin**, not a measurement. It tells us the smallest per-split energy shortfall (epsilon) that a laboratory calorimeter with the published noise could catch, and how many cycles that takes. It does **not** tell us whether nature does anything of the kind. No rig exists, no data were taken, and nothing here is a detection of the "Feeding the other side" hypothesis of Addendum 9, section 9.6 (the pre-registration calls it "Addendum 9(f)"; same section). The hypothesis stays a HYPOTHESIS.
 
 ## 1. Calibration: the control case comes back null
 

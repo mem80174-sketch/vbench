@@ -68,7 +68,7 @@ Take measured frequencies from the sky and the lab (Earth resonances, pulsar spi
 - Precedent: interacting dark-energy fits to DESI DR2 BAO (DESI Collaboration, PRD 112, 083515, 2025, doi:10.1103/tr6y-kpc6; Silva et al., arXiv:2503.23225, PRD 111, 123511, 2025).
 - Test hooks: DARK-GEARS (energy and momentum transfer), CLACKER (anti-phase versus in-phase exchange), LIGHT-DRIVEN-DE (a dark-energy term following the star-formation rate).
 
-**H12. The graviton as a link or shadow of the hidden force** (Joseph, overnight).
+**H12. The graviton as a link to the hidden force** (Joseph, overnight).
 - Precedent: bigravity (Hassan & Rosen, JHEP 02 (2012) 126, doi:10.1007/JHEP02(2012)126) and gravitational-wave oscillation (Max, Platscher & Smirnov, PRL 119, 111101, 2017, doi:10.1103/PhysRevLett.119.111101). Gravity leaking off a brane (Dvali, Gabadadze & Porrati, PLB 485, 208, 2000, doi:10.1016/S0370-2693(00)00669-9). Detecting single gravitons with quantum sensors (Tobar et al., Nat. Commun. 15, 7229, 2024, doi:10.1038/s41467-024-51420-8). Gravity-mediated entanglement tests (Bose et al., PRL 119, 240401, 2017, doi:10.1103/PhysRevLett.119.240401; Marletto & Vedral, PRL 119, 240402, 2017, doi:10.1103/PhysRevLett.119.240402).
 - Test hooks: oscillation envelope against standard-siren distances (SHADOW-GRAVITON); three trap routes (GRAVITON-TRAP). No single graviton has ever been detected.
 
