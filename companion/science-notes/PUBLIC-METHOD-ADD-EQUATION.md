@@ -42,6 +42,6 @@ Look-elsewhere correction is applied. This is a public, linear, low-amplitude pr
 
 ## Noise budget
 
-Every noise source is listed in `NOISE-BUDGET.json` (thermal/Johnson, quantization, numerical/float, sim discretization, environmental model, leakage), with its level and how it was modeled.
+Every noise source is listed in `NOISE-BUDGET.json` (not included in this companion; thermal/Johnson, quantization, numerical/float, sim discretization, environmental model, leakage), with its level and how it was modeled.
 
 

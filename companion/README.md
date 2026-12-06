@@ -16,8 +16,9 @@ This folder is a **companion** to the `vbench` toolkit. It is **not part of the 
 ```
 companion/
   README.md
-  music/            listening copies (mp3), the musical-equation text, input-frequency table
-  science-notes/    hypothesis notes, method and write-up, ruled-out list, hidden-force atlas
+  music/            listening copies (22 mp3), track index, the musical-equation text, input-frequency table
+  figures/          spectrograms, ping and space maps, overlays, and the scripts and numbers behind them
+  science-notes/    hypothesis notes, method and write-up, ruled-out list, hidden-force atlas, hold-lever and feeding tests
   posts/            draft social-post text (a draft only; nothing was posted)
 ```
 
@@ -25,7 +26,8 @@ companion/
 
 Two guides explain what each item is, why it was made, how, which tests it went through, the exact results, side stories, dead ends and open hypotheses:
 
-- `music/SONG-GUIDE.md`: every track, the "dent" and how the songs were used in the tests.
+- `music/SONG-GUIDE.md`: every track, the "dent" and how the songs were used in the tests, with each track's spectrogram and the space maps.
+- `music/TRACKS.md`: one-table index of all 22 mp3 files with length, format, size, what each is and its figure.
 - `science-notes/STORY-GUIDE.md`: the science notes, the hidden-force atlas, the sketch and its addenda, and the draft post.
 
 ## How to listen
@@ -41,6 +43,7 @@ Suggested order:
 5. `PUBLIC-COMPOSE-EQUATION.mp3` and `PUBLIC-COMPOSE-EQUATION-INVERSE.mp3`: a rendering of the written musical equation (`music/MUSICAL-EQUATION.md`, parameters in `MUSICAL-EQUATION-PARAMS.json`), forward and inverse. `SPECTROGRAM-COMPOSE-EQUATION.png` shows its spectrogram.
 6. `PUBLIC-BAO-REWIND.mp3`, `PUBLIC-TRACK-MOON-SONG.mp3`, `PUBLIC-STEM-BAO-NOTE.mp3`: sonifications tied to the BAO-REWIND and MOON-SONG tests described in the science notes.
 7. Short 12-second solos: `PUBLIC-STEM-BIG-SMALL-12s.mp3`, `PUBLIC-STEM-BUBBLES-12s.mp3`, `PUBLIC-STEM-ELEMENT-CHORD-12s.mp3`, `PUBLIC-STEM-HARMONICA-12s.mp3`, `PUBLIC-STEM-MIST-12s.mp3`.
+8. The hold-lever tracks: `PUBLIC-BAO-HOLD-0-ARMS-UP.mp3` to `PUBLIC-BAO-HOLD-4-ARMS-DOWN-3.mp3` (five 22 s steps as the hold is raised) and `PUBLIC-BAO-HOLD-LEVER-FADER.mp3` (36 s, the hold slides like a fader and the arms see-saw).
 
 Every input frequency and its published source is listed in `music/PUBLIC-VOICES.json`. These sonifications do not replace the official NASA, Chandra or LIGO renderings of the same data.
 
@@ -54,6 +57,8 @@ Every input frequency and its published source is listed in `music/PUBLIC-VOICES
 | `PUBLIC-COMPOSE-EQUATION.mp3`, `PUBLIC-COMPOSE-EQUATION-INVERSE.mp3` | musical-equation rendering, forward and inverse |
 | `PUBLIC-BAO-REWIND.mp3`, `PUBLIC-TRACK-MOON-SONG.mp3`, `PUBLIC-STEM-BAO-NOTE.mp3` | test-linked sonifications |
 | `PUBLIC-STEM-BIG-SMALL-12s.mp3`, `PUBLIC-STEM-BUBBLES-12s.mp3`, `PUBLIC-STEM-ELEMENT-CHORD-12s.mp3`, `PUBLIC-STEM-HARMONICA-12s.mp3`, `PUBLIC-STEM-MIST-12s.mp3` | 12 s solos |
+| `PUBLIC-BAO-HOLD-0-ARMS-UP.mp3` ... `PUBLIC-BAO-HOLD-4-ARMS-DOWN-3.mp3`, `PUBLIC-BAO-HOLD-LEVER-FADER.mp3` | hold-lever steps (22 s each) and the lever/fader track (36 s) |
+| `TRACKS.md` | index of every mp3: length, format, size, what it is, its figure |
 | `SPECTROGRAM-COMPOSE-EQUATION.png` | spectrogram of the equation rendering |
 | `MUSICAL-EQUATION.md`, `MUSICAL-EQUATION-PARAMS.json` | the written musical equation and its parameters |
 | `PUBLIC-VOICES.json` | input frequencies with published sources and octave maps |
@@ -65,11 +70,25 @@ Every input frequency and its published source is listed in `music/PUBLIC-VOICES
 | File | What it is |
 |---|---|
 | `SCIENCE-NOTES-DEC4-5.md` | hypotheses, tests with exact numbers, comparison with published limits, open questions for a reviewer |
-| `WHEEL-PORTAL-SKETCH-NOTE.md` | sketch hypothesis (two sides, rings, "atom cross") with Addendums 1 to 6, each mapped to published precedents |
+| `WHEEL-PORTAL-SKETCH-NOTE.md` | sketch hypothesis (two sides, rings, "atom cross") with Addendums 1 to 9, each mapped to published precedents |
 | `STORY-GUIDE.md` | guide to every item in this folder: big picture, side stories, dead ends, open hypotheses |
 | `PUBLIC-WRITEUP.md`, `PUBLIC-METHOD.md`, `PUBLIC-METHOD-ADD-EQUATION.md` | plain-language write-up and the pre-registered test method |
 | `RULED-OUT.md`, `LOOK-ELSEWHERE.md` | every no-hit result and every look-elsewhere trial count |
+| `PING-MAP.md` | every ping and sound element measured from the mp3s, and the sky, distance and white-side (HYPOTHESIS) maps |
+| `HOLD-LEVER-TEST-PREREG.md`, `HOLD-LEVER-TEST.md`, `hold-lever/` | the BAO-REWIND hold-lever test: pre-registration, results, render and measurement code, numbers |
+| `FEEDING-TEST-PREREG.md`, `FEEDING-TEST-RESULTS.md` | the feeding test (per-split energy shortfall): pre-registration and sensitivity-twin results |
 | `hidden-force-atlas/` | draft map of published hidden-force limits (write-up, figure, data tables, digitiser scripts) |
+
+### figures/
+| File | What it is |
+|---|---|
+| `spectrogram-*.png` | one spectrogram per track (22) |
+| `everything-overlay-time-frequency.png`, `everything-stacked-time-frequency.png` | all tracks overlaid and stacked |
+| `space-sky-our-side.png`, `space-distance-ladder.png`, `space-3d-log-distance.png` | real sky positions and distances of the sources behind the sounds |
+| `space-white-side-mirror.png`, `space-overlay-our-plus-white.png`, `space-stacked-white-over-our.png`, `residuals-white-side-panel.png`, `illustration-interlocking-sides.png` | white-side layer and illustration (HYPOTHESIS; residuals are real computed values) |
+| `ping-raster-12s-stems.png`, `speech-segments-markers.png`, `static-bass-buzz-diagnosis.png` | pings, speech-like windows, static and buzz diagnosis |
+| `hold-lever-stacked-steps.png`, `feeding-test-sensitivity.png` | hold-lever steps; feeding-test twin sensitivity |
+| `*.py`, `*.json` | the scripts that made the figures and the numbers they measured |
 
 ### posts/
 | File | What it is |
@@ -78,4 +97,4 @@ Every input frequency and its published source is listed in `music/PUBLIC-VOICES
 
 ## Status
 
-Draft, for review. The ideas are the author's hypotheses, written with an AI assistant; the checks, numbers and citations are in the notes so a reviewer can verify or reject them.
+Draft, for review. Licence: the audio, figures and notes in this folder are CC BY 4.0 (`../LICENSE-MEDIA.md`); the scripts are MIT (`../LICENSE`). The ideas are the author's hypotheses, written with an AI assistant; the checks, numbers and citations are in the notes so a reviewer can verify or reject them.

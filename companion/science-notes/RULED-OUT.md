@@ -1,6 +1,6 @@
 # RULED-OUT
 
-Credit: Joseph A. Guidetti (module ideas and names), analysis by his assistant. Every module and hybrid with **no hit**: the limit we actually reached, the confidence level, the data, and the best published limit (sourced). 'NEW' only marks a new parametrisation; **no row is a new or tighter physical limit** unless stated, and none is.
+Credit: Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot). Module ideas and names are Joseph's; the analysis was run by Aaron. Every module and hybrid with **no hit**: the limit we actually reached, the confidence level, the data, and the best published limit (sourced). 'NEW' only marks a new parametrisation; **no row is a new or tighter physical limit** unless stated, and none is.
 
 | module | parameter | our limit | CL | data | best published | comparison | flag |
 |---|---|---|---|---|---|---|---|

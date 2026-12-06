@@ -44,7 +44,7 @@ for name,f0 in [('HI 21 cm',5418.418),('Cs-133',4383.388),('H-alpha vis',251.417
     w=int(0.02*sr); r=(e[w:]-e[:-w])/(e[:-w]+1e-6); p,_=signal.find_peaks(r,height=0.25,distance=int(0.5*sr)); tt=(p+w/2)/sr
     bs[name]=dict(f_Hz=f0,detected=tt.tolist(),stats=stats(tt) if len(tt)>1 else None)
 gate=[float(k) for k in range(1,12)]
-out['BIG-SMALL']=dict(per_line=bs,scheduled_gate_attacks=gate,scheduled_stats=stats(gate),pitches_Hz=[5418.418,4383.388,251.417,339.415],kind='production clock: every voice is multiplied by the 1 s holdgate (open 0.5 s of each 1.0 s, exponential tail after each closing edge, tau 0.5 s) so each line re-attacks once per second; pitches are data lines (HI 21 cm, Cs-133 transition, H-alpha, H-beta) mapped by exact octave/visible-octave rules',noise={'note':'no noise bed; four sine lines only'},kind_class='production clock on data pitches')
+out['BIG-SMALL']=dict(per_line=bs,scheduled_gate_attacks=gate,scheduled_stats=stats(gate),pitches_Hz=[5418.418,4383.388,251.417,339.415],kind='production clock: every voice is multiplied by the 1 s on/off gate (open 0.5 s of each 1.0 s, exponential tail after each closing edge, tau 0.5 s) so each line re-attacks once per second; pitches are data lines (HI 21 cm, Cs-133 transition, H-alpha, H-beta) mapped by exact octave/visible-octave rules',noise={'note':'no noise bed; four sine lines only'},kind_class='production clock on data pitches')
 # ELEMENT-CHORD
 sr,x=load('PUBLIC-STEM-ELEMENT-CHORD-12s'); m=x.mean(1)
 f,t,Sx=signal.stft(m,sr,nperseg=2048,noverlap=1536)[:3]; fl=np.sum(np.abs(Sx),axis=0); 

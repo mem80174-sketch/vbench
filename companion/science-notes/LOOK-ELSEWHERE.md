@@ -1,5 +1,7 @@
 # LOOK-ELSEWHERE
 
+Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot)
+
 Global thresholds: **evidence = 3 sigma global (p 2.7e-3), discovery = 5 sigma global (p 5.7e-7)**, corrected across all modules and grid cells (Sidak, conservative; Gross & Vitells 2010 for scans).
 
 | family | trials | basis | local z for 3-sigma global |

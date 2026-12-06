@@ -4,6 +4,7 @@ title: "vbench: calibrate-first digital twins with four-number scoring"
 version: 0.1.0
 date-released: 2026-12-05
 license: MIT
+repository-code: "https://github.com/mem80174-sketch/vbench"
 type: software
 abstract: >-
   A small open framework for digital twins of instruments and data pipelines. A twin may forecast only after it reproduces a published real result
@@ -15,4 +16,4 @@ authors:
     orcid: "https://orcid.org/0009-0001-3669-0723"
     affiliation: "Independent researcher, California, USA"
 # Credit line (author's wording): Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot). The AI assistant is credited but is not listed as an author (journal/COPE policy).
-# TODO before release: add the repository URL (planned under GitHub account mem80174-sketch; not created yet).
+# Companion audio, figures and notes in companion/ are CC BY 4.0 (see LICENSE-MEDIA.md); the code is MIT.

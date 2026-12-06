@@ -14,7 +14,7 @@ Joseph hears (1) sonar or radar sweeps, echo and pings, (2) static like a nearly
 - **Talking** is not found by the measurement (section 6). Auditory pareidolia is the likely reason.
 - **Wind and breathing-like swell** are a noise layer (the MIST bed) and 10-second and 1-second level cycles (section 7). No modulation rate is a stand-in for the breathing-nucleus idea of Addendum 5.
 
-## 2. Sound-elements table (all 16 tracks)
+## 2. Sound-elements table (all 16 original tracks; the six hold-lever renders are measured in `HOLD-LEVER-TEST.md`)
 
 Columns: element, tracks, measured Hz or band, source in the code, data or production. "Data" means the number comes from a published measurement (octave-folded to audible range where stated). "Production" means a choice made in building the track (a clock, a seed, an envelope).
 

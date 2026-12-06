@@ -45,6 +45,7 @@ analysis.z_local_for_global5(15000)   # local z needed for a 5-sigma global dete
 ## Data and licence notes
 
 * Code: MIT (see `LICENSE`).
+* Companion audio, figures and notes (`companion/`): CC BY 4.0 (see `LICENSE-MEDIA.md`).
 * `src/vbench/data/ng15_hd_ceffyl/` holds four `.npy` arrays (HD free-spectrum KDE of the NANOGrav 15-yr data set; the density array is about 2.3 MiB), copied unchanged from Zenodo record 10.5281/zenodo.8060824 v1.0.0 (file checksum matched the record). **That record is licensed CC-BY 4.0** (checked on the Zenodo API, 2026-12-05), which allows redistribution with attribution: see `src/vbench/data/NOTICE.md`. The MIT licence covers the code only.
 * No private data, keys or credentials are in this package.
 

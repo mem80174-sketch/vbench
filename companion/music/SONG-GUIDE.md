@@ -77,7 +77,7 @@ Two small things to know. First, the Perseus row uses the press-release arithmet
 
 ## 3. Track by track
 
-All 16 listening copies are in this folder. They were all generated from the files named in `README-COMPOSE-EQUATION.md`, `MUSICAL-EQUATION.md`, `PUBLIC-AUDIO-MAP.json` and the voices table. The generator scripts are **not** included, so a reader rebuilds from the equation and the voices table (section 6 says how).
+All 22 listening copies are in this folder: the 16 original tracks and the six hold-lever renders of section 3.6A. `TRACKS.md` lists every file with its length and its figure, and each section below ends with the file to play and its pictures. They were all generated from the files named in `README-COMPOSE-EQUATION.md`, `MUSICAL-EQUATION.md`, `PUBLIC-AUDIO-MAP.json` and the voices table. The generator scripts are **not** included, so a reader rebuilds from the equation and the voices table (section 6 says how).
 
 ### 3.1 `PUBLIC-CHORD.mp3`: the in-tune chord
 
@@ -88,6 +88,13 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Results and limits.** Tuned forward: the peak of the field stays within one grid step (0.48 m, the focal spot size) of the dent at every time step; mean displacement 0.30 m, maximum 0.48 m; 0 survivors. The chord does not couple to the Schumann cavity, the Earth or the pulsars. A tone chosen from a physical frequency does not drive that physical system.
 - **Open ideas.** Whether any audible ratio set built from the Earth-ionosphere resonances has an acoustics-only reason to sound "more stable" than a control set has not been tested.
 
+
+**Listen and look.** Play: `PUBLIC-CHORD.mp3` (60 s).
+
+![Spectrogram of the in-tune chord: seven steady lines, each one a row of the voices table.](../figures/spectrogram-CHORD.png)
+
+*Spectrogram of the in-tune chord: seven steady lines, each one a row of the voices table.* (`figures/spectrogram-CHORD.png`)
+
 ### 3.2 `PUBLIC-FORWARD-INVERSE.mp3`: the crab canon
 
 - **What you hear.** The same material forward and time-reversed (60 s, mono). Lines **[measured on the mp3]**: 125.3 Hz (0 dB), 93.1 (-0), then 528.0 (-27), 114.4 (-40), 135.2 (-42), 83.2 (-43), 109.2 (-44). The two core tones dominate; the rest sit 27 to 44 dB below them. This differs from the chord, where all seven are within 7 dB. The reason was not isolated in this guide.
@@ -96,6 +103,13 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Tests it went through.** It matches the "tuned inverse" and "tuned forward plus inverse" conditions of the focal-surround test (the model uses the condition, not the file), and the forward-plus-inverse overlay (section 4.3).
 - **Results and limits.** Tuned inverse is identical to tuned forward on the grid (mean displacement 0.30 m, maximum 0.48 m). Forward plus inverse is the only condition with a large excursion: mean displacement 0.4344 m, maximum 3.1108 m in one phase step, annular-maximum fraction 0.125, local z of the mean displacement -1.119. That did not survive look-elsewhere correction (threshold 7.0515). A finite set of waves produces side lobes; a ring-shaped maximum can occur without any new effect.
 - **Open ideas.** A real room with a speaker array could check the model's 0.48 m spot and side lobes directly; that is a replication of Fink and Draeger, not of anything new.
+
+
+**Listen and look.** Play: `PUBLIC-FORWARD-INVERSE.mp3` (60 s).
+
+![Spectrogram of the crab canon: the material forward and time-reversed, with the quieter inversion.](../figures/spectrogram-FORWARD-INVERSE.png)
+
+*Spectrogram of the crab canon: the material forward and time-reversed, with the quieter inversion.* (`figures/spectrogram-FORWARD-INVERSE.png`)
 
 ### 3.3 `PUBLIC-SYMPHONY.mp3`: the full arrangement
 
@@ -106,6 +120,13 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Results and limits.** See 3.2 and 4.3. The chirp is a sketch of the published sweep, not LIGO data.
 - **Open ideas.** A Saturn voice (kronoseismology) is a stated gap. A later published mode table could fill it without inventing a note.
 
+
+**Listen and look.** Play: `PUBLIC-SYMPHONY.mp3` (60 s).
+
+![Spectrogram of the full symphony: the cosmic voices, the 1 Hz / 0.25 Hz pulse and the schematic GW150914 chirp.](../figures/spectrogram-SYMPHONY.png)
+
+*Spectrogram of the full symphony: the cosmic voices, the 1 Hz / 0.25 Hz pulse and the schematic GW150914 chirp.* (`figures/spectrogram-SYMPHONY.png`)
+
 ### 3.4 `PUBLIC-CHORD-FIBNEG.mp3`, `PUBLIC-FORWARD-INVERSE-FIBNEG.mp3`, `PUBLIC-SYMPHONY-FIBNEG.mp3`: Fibonacci pitches and negative arms
 
 - **What you hear.** The same three layouts with the Fibonacci integers as hertz: 55, 89, 144, 233, 377, 610, 987 and 1597 Hz, plus the "negative" arms. Lines **[measured on the mp3]**: chord: 55.0 Hz (0 dB), 89.0 (-7), 144.0 (-10), 82.5 (-11, 55 x 3/2), then a cluster at 958 to 1,065 Hz (about -19 to -21). Forward-inverse: 125.3, 93.1, 233.0, 89.0, 377.1, 55.0, 144.1, 82.5, 610.1, 958.2. Symphony: 89.0 (0 dB), 55.0 (-1), 143.9 (-3), 377.0 (-4), 233.0 (-4), 82.5 (-5), 610.0 (-6), 125.3 (-9), 93.1 (-10), 958.2 (-10). The 958 to 1,065 Hz lines sit around the 987 Hz Fibonacci pitch; I did not separate whether they come from gating sidebands, the conjugate arm or the swell.
@@ -114,6 +135,21 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Tests they went through.** The golden test (tuner-lock and anti-lock arms, section 4.2) and the Fibonacci/negative test (section 4.2).
 - **Results and limits.** Positive plus its exact invert cancels: -275.65 dB in the audio buffer and -632.09 dB on the focus grid. That is ordinary linearity. In the field model, positive alone and negative alone are identical (mean displacement 0.30 m); positive plus conjugate raises the mean field intensity from 39.84 to 45.61 (beats) and gives mean displacement 0.9675 m with a maximum of 5.8197 m; 0 survivors (n = 162,000, threshold 6.9545).
 - **Open ideas.** The model is linear, so it cannot tell a Fibonacci chord from any other chord of the same band. Whether a nonlinear medium would "care" is outside this low-amplitude public protocol.
+
+
+**Listen and look.** Play: `PUBLIC-CHORD-FIBNEG.mp3` (60 s); `PUBLIC-FORWARD-INVERSE-FIBNEG.mp3` (60 s); `PUBLIC-SYMPHONY-FIBNEG.mp3` (60 s).
+
+![Spectrogram of the chord with Fibonacci pitches and negative arms.](../figures/spectrogram-CHORD-FIBNEG.png)
+
+*Spectrogram of the chord with Fibonacci pitches and negative arms.* (`figures/spectrogram-CHORD-FIBNEG.png`)
+
+![Spectrogram of the crab canon on the Fibonacci / negative-arm material.](../figures/spectrogram-FORWARD-INVERSE-FIBNEG.png)
+
+*Spectrogram of the crab canon on the Fibonacci / negative-arm material.* (`figures/spectrogram-FORWARD-INVERSE-FIBNEG.png`)
+
+![Spectrogram of the symphony with Fibonacci pitches (F-numbered lines) and negative arms.](../figures/spectrogram-SYMPHONY-FIBNEG.png)
+
+*Spectrogram of the symphony with Fibonacci pitches (F-numbered lines) and negative arms.* (`figures/spectrogram-SYMPHONY-FIBNEG.png`)
 
 ### 3.5 `PUBLIC-COMPOSE-EQUATION.mp3` and `PUBLIC-COMPOSE-EQUATION-INVERSE.mp3`: the written musical equation
 
@@ -125,6 +161,21 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Results and limits.** See 4.3. A spectrogram is in `SPECTROGRAM-COMPOSE-EQUATION.png`.
 - **Open ideas.** A different renderer (a second synthesiser from the same equation) would test whether the equation is complete as written.
 
+
+**Listen and look.** Play: `PUBLIC-COMPOSE-EQUATION.mp3` (60 s); `PUBLIC-COMPOSE-EQUATION-INVERSE.mp3` (60 s).
+
+![Spectrogram of the written musical equation, forward.](../figures/spectrogram-COMPOSE-EQUATION.png)
+
+*Spectrogram of the written musical equation, forward.* (`figures/spectrogram-COMPOSE-EQUATION.png`)
+
+![Spectrogram of the written musical equation, inverse.](../figures/spectrogram-COMPOSE-EQUATION-INVERSE.png)
+
+*Spectrogram of the written musical equation, inverse.* (`figures/spectrogram-COMPOSE-EQUATION-INVERSE.png`)
+
+![The original spectrogram of the equation rendering, kept from the first release.](SPECTROGRAM-COMPOSE-EQUATION.png)
+
+*The original spectrogram of the equation rendering, kept from the first release.* (`SPECTROGRAM-COMPOSE-EQUATION.png`)
+
 ### 3.6 `PUBLIC-BAO-REWIND.mp3`: a rewind-and-replay of a clustering test
 
 - **What you hear.** 22 s, mono. Pitches 110 to 880 Hz. The track is labelled in its metadata as a sonification of mock arrays with a deterministic mapping and no measurement: rewind 0 to 8 s, hold 8 to 10 s, replay 10 to 18 s, residual scan 18 to 22 s. Broad lines **[measured on the mp3]**: 140.8 Hz, 73.0, 370.7, 211.5, 147.6.
@@ -135,6 +186,17 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Open ideas.** Run the real BOSS reconstruction; test why the planted sphere is missed (smoothing scale, bin size, or the twin itself).
 - **Hold-lever test (sonification design, not a physics measurement).** The hold was raised in five pre-registered steps (offset 0, +1, +1.5, +2, +3 octaves) and in a 36 s lever/fader track where the hold slides up and down and the arms follow. The residual-scan ping cluster (times, count, and, to a fraction of a semitone on average, pitches) stayed fixed. A short-window pitch picker was unstable on two pulses, so the pre-registered formal box is unclear; the scan waveform itself matches the original scan at correlation 0.9999 or above. Write-up: `../science-notes/HOLD-LEVER-TEST.md`. The audio is in this folder as `PUBLIC-BAO-HOLD-*.mp3`.
 
+
+**Listen and look.** Play: `PUBLIC-BAO-REWIND.mp3` (22 s).
+
+![Annotated spectrogram of BAO-REWIND: rewind (0-8 s), hold (8-10 s), replay (10-18 s) and residual scan (18-22 s). The two slides make the V-shaped "arms".](../figures/spectrogram-BAO-REWIND.png)
+
+*Annotated spectrogram of BAO-REWIND: rewind (0-8 s), hold (8-10 s), replay (10-18 s) and residual scan (18-22 s). The two slides make the V-shaped "arms".* (`figures/spectrogram-BAO-REWIND.png`)
+
+![Speech-like windows: where the sound most resembles talking (green windows; dashed box = best window when none passes). The first panel pair is BAO-REWIND.](../figures/speech-segments-markers.png)
+
+*Speech-like windows: where the sound most resembles talking (green windows; dashed box = best window when none passes). The first panel pair is BAO-REWIND.* (`figures/speech-segments-markers.png`)
+
 ### 3.6A The hold-lever tracks (`PUBLIC-BAO-HOLD-0-ARMS-UP.mp3` to `PUBLIC-BAO-HOLD-4-ARMS-DOWN-3.mp3`, and `PUBLIC-BAO-HOLD-LEVER-FADER.mp3`)
 
 - **What you hear.** Five 22 s mono steps, and one 36 s lever/fader track, all 128 kb/s. In the original V the hold sits low and the two slides angle up from it. Raising the hold first flattens the arms, then tips them downward. The 36 s track is that seesaw running continuously, two cycles in 32 s, with the same residual-scan chatter in the last 4 s. The scan pings do not ride the arms.
@@ -142,6 +204,37 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **How they were made.** The published mapping was reconstructed (the baseline matches `PUBLIC-BAO-REWIND.mp3` at correlation 1.0, lag 0). Only the hold's frequency scale was changed; the residual-scan formula was not. Offsets and the metric were written down and committed (`2583435`) before any of these files was rendered.
 - **Tests they went through.** The hold-lever test itself (`../science-notes/HOLD-LEVER-TEST.md`).
 - **Results and limits.** The scan is data-tied (it stays fixed while the arms move). This is a sonification design test, not a physics measurement. The pre-registered formal box is unclear because of a few short-window pitch picks and a single-bin hold control; those are limits of the pickers. No claim about the real sky.
+
+
+**Listen and look.** Play: `PUBLIC-BAO-HOLD-0-ARMS-UP.mp3` (22 s); `PUBLIC-BAO-HOLD-1-LEVEL.mp3` (22 s); `PUBLIC-BAO-HOLD-2-ARMS-DOWN-1.5.mp3` (22 s); `PUBLIC-BAO-HOLD-3-ARMS-DOWN-2.mp3` (22 s); `PUBLIC-BAO-HOLD-4-ARMS-DOWN-3.mp3` (22 s); `PUBLIC-BAO-HOLD-LEVER-FADER.mp3` (36 s).
+
+![The five hold steps stacked: as the hold rises the arms go from up, to level, to down, while the residual-scan pings stay put. Sonification design test, not a physics measurement.](../figures/hold-lever-stacked-steps.png)
+
+*The five hold steps stacked: as the hold rises the arms go from up, to level, to down, while the residual-scan pings stay put. Sonification design test, not a physics measurement.* (`figures/hold-lever-stacked-steps.png`)
+
+![Step 0 (offset 0): arms angle up, as in the original track.](../figures/spectrogram-BAO-HOLD-0-ARMS-UP.png)
+
+*Step 0 (offset 0): arms angle up, as in the original track.* (`figures/spectrogram-BAO-HOLD-0-ARMS-UP.png`)
+
+![Step 1 (+1 octave): arms close to level.](../figures/spectrogram-BAO-HOLD-1-LEVEL.png)
+
+*Step 1 (+1 octave): arms close to level.* (`figures/spectrogram-BAO-HOLD-1-LEVEL.png`)
+
+![Step 2 (+1.5 octaves): arms start to slope down.](../figures/spectrogram-BAO-HOLD-2-ARMS-DOWN-1.5.png)
+
+*Step 2 (+1.5 octaves): arms start to slope down.* (`figures/spectrogram-BAO-HOLD-2-ARMS-DOWN-1.5.png`)
+
+![Step 3 (+2 octaves): arms slope further down.](../figures/spectrogram-BAO-HOLD-3-ARMS-DOWN-2.png)
+
+*Step 3 (+2 octaves): arms slope further down.* (`figures/spectrogram-BAO-HOLD-3-ARMS-DOWN-2.png`)
+
+![Step 4 (+3 octaves): steepest downward arms.](../figures/spectrogram-BAO-HOLD-4-ARMS-DOWN-3.png)
+
+*Step 4 (+3 octaves): steepest downward arms.* (`figures/spectrogram-BAO-HOLD-4-ARMS-DOWN-3.png`)
+
+![The 36 s lever/fader track: the hold slides up and down like a fader and the arms see-saw with it.](../figures/spectrogram-BAO-HOLD-LEVER-FADER.png)
+
+*The 36 s lever/fader track: the hold slides up and down like a fader and the arms see-saw with it.* (`figures/spectrogram-BAO-HOLD-LEVER-FADER.png`)
 
 ### 3.7 `PUBLIC-STEM-BAO-NOTE.mp3`: the sound-horizon note
 
@@ -151,12 +244,30 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **Tests it went through.** None on the audio. The twin behind it fitted public DESI and BOSS BAO tables with an approximate compressed-CMB prior; DR2 BAO plus CMB prefers w0-wa at 2.1 sigma against DESI's own 3.1 sigma with the full likelihood. Ours is an approximation and is not a replication.
 - **Results and limits.** It is a note, with an analogy to the acoustic scale. It is not a measurement.
 
+
+**Listen and look.** Play: `PUBLIC-STEM-BAO-NOTE.mp3` (6 s).
+
+![Spectrogram of the sound-horizon note: 320.3 Hz and its harmonics, decaying.](../figures/spectrogram-STEM-BAO-NOTE.png)
+
+*Spectrogram of the sound-horizon note: 320.3 Hz and its harmonics, decaying.* (`figures/spectrogram-STEM-BAO-NOTE.png`)
+
 ### 3.8 `PUBLIC-TRACK-MOON-SONG.mp3`: the Apollo 12 impact, sped up
 
 - **What you hear.** 20 s, mono, **22.05 kHz** sample rate (not 44.1) **[measured on the mp3]**. Broad energy 108 to 280 Hz: 121.9 Hz, 196.8, 108.6, 280.3.
 - **Why it is here.** "The Moon in the song." The Apollo 12 lunar module was crashed into the Moon on Nov 20, 1969, and the surface seismometer rang for a long time. The track plays that real record time-compressed by 270: audible frequency = real frequency x 270, real band 0.2 to 3.3 Hz, window -15 to +75 minutes around the impact (90 min / 270 = 20 s).
 - **Tests it went through.** MOON-SONG (look-elsewhere 12 trials, local z 3.69): the impact coda lasts 1,110 s above twice the pre-impact noise; the peak 30-s rms is 70 counts against 6.6 before (11 times). Periodicity of 6,637 catalogued events: peaks at 13.6, 27.5, 14.8 and 29.6 days (tidal, explained) and at 203 days (near the literature value, which is from memory and unverified); no unexplained period claimed.
 - **Results and limits.** The spectral-line detector on this data false-flags 3 of 8 nulls, so it is not trusted and no line claims are made. The first detection rule failed (6 of 8) and was replaced; the replacement still fails, which is why that module is listed as a failure of the detector, not a lunar result.
+
+
+**Listen and look.** Play: `PUBLIC-TRACK-MOON-SONG.mp3` (20 s).
+
+![Spectrogram of the Apollo 12 impact record, sped up 270 times.](../figures/spectrogram-TRACK-MOON-SONG.png)
+
+*Spectrogram of the Apollo 12 impact record, sped up 270 times.* (`figures/spectrogram-TRACK-MOON-SONG.png`)
+
+![Where the static and the bass buzz come from: waveform, modulation spectrum, band power and the clipping check.](../figures/static-bass-buzz-diagnosis.png)
+
+*Where the static and the bass buzz come from: waveform, modulation spectrum, band power and the clipping check.* (`figures/static-bass-buzz-diagnosis.png`)
 
 ### 3.9 The five 12-second solos
 
@@ -167,6 +278,92 @@ All 16 listening copies are in this folder. They were all generated from the fil
 - **`PUBLIC-STEM-MIST-12s.mp3`** (stereo). Cloud-chamber percussion using the published sea-level muon flux scaled to a stated 100 cm^2 area, as a rhythm, not a measurement. Mostly low-frequency, 29 to 100 Hz, not tonal.
 
 These solos were not run through any test on their own. They are the pieces of the full equation, kept separate so a reader can hear them one at a time. **A level note:** the README says the tracks peak about -3 dBFS; the five 12-second solos decode to 0.0 to +0.1 dBFS **[measured on the mp3]**, which is mp3 overshoot on a normalised file and can clip on some players. Lower the volume or re-render if that matters.
+
+
+**Listen and look.** Play: `PUBLIC-STEM-BIG-SMALL-12s.mp3` (12 s); `PUBLIC-STEM-BUBBLES-12s.mp3` (12 s); `PUBLIC-STEM-ELEMENT-CHORD-12s.mp3` (12 s); `PUBLIC-STEM-HARMONICA-12s.mp3` (12 s); `PUBLIC-STEM-MIST-12s.mp3` (12 s).
+
+![BIG-SMALL solo: the "big" hydrogen line (5,418 Hz) and Cs-133 line (4,383 Hz) next to the "small" H-alpha and H-beta lines (251.4 and 339.4 Hz), gated once per second.](../figures/spectrogram-STEM-BIG-SMALL-12s.png)
+
+*BIG-SMALL solo: the "big" hydrogen line (5,418 Hz) and Cs-133 line (4,383 Hz) next to the "small" H-alpha and H-beta lines (251.4 and 339.4 Hz), gated once per second.* (`figures/spectrogram-STEM-BIG-SMALL-12s.png`)
+
+![BUBBLES solo: the Minnaert bubble chorus.](../figures/spectrogram-STEM-BUBBLES-12s.png)
+
+*BUBBLES solo: the Minnaert bubble chorus.* (`figures/spectrogram-STEM-BUBBLES-12s.png`)
+
+![ELEMENT-CHORD solo: spectral lines of H, O, Si, He and Au mapped to audible pitch.](../figures/spectrogram-STEM-ELEMENT-CHORD-12s.png)
+
+*ELEMENT-CHORD solo: spectral lines of H, O, Si, He and Au mapped to audible pitch.* (`figures/spectrogram-STEM-ELEMENT-CHORD-12s.png`)
+
+![HARMONICA solo: just-intonation harmonics on the 93.12 Hz tonic.](../figures/spectrogram-STEM-HARMONICA-12s.png)
+
+*HARMONICA solo: just-intonation harmonics on the 93.12 Hz tonic.* (`figures/spectrogram-STEM-HARMONICA-12s.png`)
+
+![MIST solo: cloud-chamber percussion with a mist bed (the rain or waterfall sound).](../figures/spectrogram-STEM-MIST-12s.png)
+
+*MIST solo: cloud-chamber percussion with a mist bed (the rain or waterfall sound).* (`figures/spectrogram-STEM-MIST-12s.png`)
+
+![Every ping in the five 12-second solos, detected from the mp3 and compared with the schedule in the equation (the "radar" beeps).](../figures/ping-raster-12s-stems.png)
+
+*Every ping in the five 12-second solos, detected from the mp3 and compared with the schedule in the equation (the "radar" beeps).* (`figures/ping-raster-12s-stems.png`)
+
+---
+
+### 3.10 All tracks together: overlays and the space maps
+
+These pictures put every track's pings and sounds in one place. The sky and distance maps use real catalogue positions and distances. The white-side maps are a **HYPOTHESIS** layer drawn from the sketch note's geometry; they carry real computed residuals, but the white side itself is not a measured thing. Details: `../science-notes/PING-MAP.md`.
+
+![All tracks overlaid on one time-frequency plot: spectral ridges and pings.](../figures/everything-overlay-time-frequency.png)
+
+*All tracks overlaid on one time-frequency plot: spectral ridges and pings.* (`figures/everything-overlay-time-frequency.png`)
+
+![The same, stacked track by track.](../figures/everything-stacked-time-frequency.png)
+
+*The same, stacked track by track.* (`figures/everything-stacked-time-frequency.png`)
+
+![Sky map, our side: sources with real sky positions (Mollweide), each marked with the sound it became.](../figures/space-sky-our-side.png)
+
+*Sky map, our side: sources with real sky positions (Mollweide), each marked with the sound it became.* (`figures/space-sky-our-side.png`)
+
+![The same sources against distance, log scale, from catalogue values.](../figures/space-distance-ladder.png)
+
+*The same sources against distance, log scale, from catalogue values.* (`figures/space-distance-ladder.png`)
+
+![The same sources in 3D, with log distance.](../figures/space-3d-log-distance.png)
+
+*The same sources in 3D, with log distance.* (`figures/space-3d-log-distance.png`)
+
+![White-side mirror map (HYPOTHESIS): the points mirrored through the sketch geometry, carrying the real rounding residuals and negative values.](../figures/space-white-side-mirror.png)
+
+*White-side mirror map (HYPOTHESIS): the points mirrored through the sketch geometry, carrying the real rounding residuals and negative values.* (`figures/space-white-side-mirror.png`)
+
+![Our side and the white side overlaid (HYPOTHESIS layer on top of real positions).](../figures/space-overlay-our-plus-white.png)
+
+*Our side and the white side overlaid (HYPOTHESIS layer on top of real positions).* (`figures/space-overlay-our-plus-white.png`)
+
+![The white side stacked above our side, as in the sketch (HYPOTHESIS layer).](../figures/space-stacked-white-over-our.png)
+
+*The white side stacked above our side, as in the sketch (HYPOTHESIS layer).* (`figures/space-stacked-white-over-our.png`)
+
+![The residuals alone: equal-temperament cents, Fibonacci conjugate arm, voice polarity, mp3 against wav, BAO slice. Real computed values only.](../figures/residuals-white-side-panel.png)
+
+*The residuals alone: equal-temperament cents, Fibonacci conjugate arm, voice polarity, mp3 against wav, BAO slice. Real computed values only.* (`figures/residuals-white-side-panel.png`)
+
+![Illustration, HYPOTHESIS, not data: interlocking halves, our side and the white side, with the gravity nucleus and three entanglement links.](../figures/illustration-interlocking-sides.png)
+
+*Illustration, HYPOTHESIS, not data: interlocking halves, our side and the white side, with the gravity nucleus and three entanglement links.* (`figures/illustration-interlocking-sides.png`)
+
+### 3.11 Science figures that travel with the guides
+
+These two are not tied to a track but are part of the same release.
+
+![Feeding test twin: how small a per-split energy shortfall each lab platform could detect. A sensitivity curve, not a result about nature.](../figures/feeding-test-sensitivity.png)
+
+*Feeding test twin: how small a per-split energy shortfall each lab platform could detect. A sensitivity curve, not a result about nature.* (`figures/feeding-test-sensitivity.png`)
+
+![Hidden-force atlas (draft): published exclusion limits for hidden-force couplings against range.](../science-notes/hidden-force-atlas/HIDDEN-FORCE-ATLAS.png)
+
+*Hidden-force atlas (draft): published exclusion limits for hidden-force couplings against range.* (`science-notes/hidden-force-atlas/HIDDEN-FORCE-ATLAS.png`)
+
 
 ---
 
