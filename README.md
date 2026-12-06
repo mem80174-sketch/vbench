@@ -1,5 +1,7 @@
 # vbench — calibrate-first digital twins with four-number scoring
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24885597.svg)](https://doi.org/10.5281/zenodo.24885597)
+
 **Status: Released 2026-12-05, version 0.1.0.**
 
 **Credit: Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot).** Joseph A. Guidetti is the sole author; the AI assistant is credited (README, `CITATION.cff`, paper acknowledgements) but not listed as an author, following journal/COPE policy.
@@ -55,4 +57,4 @@ analysis.z_local_for_global5(15000)   # local z needed for a 5-sigma global dete
 * The LSW twin is single-pass and vacuum-only; above ~0.7 meV it does not reproduce the published combined limit; ALPS II and cavity-enhanced designs are not modelled.
 * `ringbec` is a linear-phonon Gaussian-state model; it is an analog for expanding-universe phonon physics, not cosmology.
 * All DOIs in `paper.bib` were re-checked on 2026-12-05 against Crossref and doi.org (the Zenodo dataset DOI is a DataCite record and is not in Crossref; it resolves at doi.org and the Zenodo API). The ALPS I arXiv id 1004.1313, cited in `NOTICE.md`, matches the Ehret et al. 2010 DOI.
-* Author affiliation and ORCID are in `CITATION.cff` and `paper.md`. Public repository: https://github.com/mem80174-sketch/vbench. A Zenodo DOI will be added once the record is created.
+* Author affiliation and ORCID are in `CITATION.cff` and `paper.md`. Public repository: https://github.com/mem80174-sketch/vbench. Archived on Zenodo: [10.5281/zenodo.24885597](https://doi.org/10.5281/zenodo.24885597) (v1.0.0; concept DOI for all versions [10.5281/zenodo.24885596](https://doi.org/10.5281/zenodo.24885596)).

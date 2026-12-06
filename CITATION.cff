@@ -4,6 +4,7 @@ title: "vbench: calibrate-first digital twins with four-number scoring"
 version: 0.1.0
 date-released: 2026-12-05
 license: MIT
+doi: 10.5281/zenodo.24885597
 repository-code: "https://github.com/mem80174-sketch/vbench"
 type: software
 abstract: >-
@@ -17,4 +18,10 @@ authors:
     affiliation: "Independent researcher, California, USA"
 # Credit line (author's wording): Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot). The AI assistant is credited but is not listed as an author (journal/COPE policy).
 # Companion audio, figures and notes in companion/ are CC BY 4.0 (see LICENSE-MEDIA.md); the code is MIT.
-# Zenodo DOI: to be added once the record is issued.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24885596
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.24885597
+    description: Version v1.0.0 on Zenodo
