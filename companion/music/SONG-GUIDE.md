@@ -2,7 +2,7 @@
 
 Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot)
 
-Status: DRAFT for a reviewer. Written Dec 5, 2026. Companion to `../README.md`. Not part of the `vbench` package or its paper.
+Status: Published Dec 5, 2026. Written Dec 5, 2026. Companion to `../README.md`. Not part of the `vbench` package or its paper.
 
 This guide exists so that a reader who opens one `.mp3` can find out, in one place, why it exists, how it was built, which tests it went through, the exact numbers those tests gave, what went wrong on the way, and which questions are still open. Everything stated as a number was read from a result file or measured on the mp3 in this folder while writing the guide (marked **[measured on the mp3]**). Where a number could not be found, the guide says so.
 
@@ -360,9 +360,9 @@ These two are not tied to a track but are part of the same release.
 
 *Feeding test twin: how small a per-split energy shortfall each lab platform could detect. A sensitivity curve, not a result about nature.* (`figures/feeding-test-sensitivity.png`)
 
-![Hidden-force atlas (draft): published exclusion limits for hidden-force couplings against range.](../science-notes/hidden-force-atlas/HIDDEN-FORCE-ATLAS.png)
+![Hidden-force atlas: published exclusion limits for hidden-force couplings against range.](../science-notes/hidden-force-atlas/HIDDEN-FORCE-ATLAS.png)
 
-*Hidden-force atlas (draft): published exclusion limits for hidden-force couplings against range.* (`science-notes/hidden-force-atlas/HIDDEN-FORCE-ATLAS.png`)
+*Hidden-force atlas: published exclusion limits for hidden-force couplings against range.* (`science-notes/hidden-force-atlas/HIDDEN-FORCE-ATLAS.png`)
 
 
 ---

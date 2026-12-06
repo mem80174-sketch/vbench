@@ -1,6 +1,6 @@
-# Hidden-force atlas: a sourced scaffold for exclusion maps (DRAFT, not posted)
+# Hidden-force atlas: a sourced scaffold for exclusion maps
 
-Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot). DRAFT.
+Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot).
 
 ## Aim
 Hidden-sector searches are reported on different axes (Yukawa alpha-lambda, dark-photon epsilon-mass, Delta Neff, sigma/m, direct detection). We collect the bounds used by our modules on one page and keep **quoted** numbers strictly apart from **our own derived** ones, with a verification flag on every row.
@@ -12,5 +12,5 @@ Hidden-sector searches are reported on different axes (Yukawa alpha-lambda, dark
 - D/E. Cluster mergers and LZ: an unscreened ionised mirror plasma has Rutherford sigma_T/m ~ 1.4e3 cm^2/g at 3000 km/s, about 3000 times the Harvey et al. bound, so only neutral, compact or screened mirror matter can pass; LZ is blind below 9 GeV; the LZ 2025 90% exclusion, median expected and discovery-potential curves are vector-digitised from its Fig. 5 (minimum 2.18e-48 at 40 GeV vs 2.2e-48 in the text).
 - F. Quoted numbers that are not map curves (MICROSCOPE, LLR, Cassini, Broussard, GRACE-FO, LISA, NANOGrav, Planck, MAGIS/AION).
 
-## Limits of this draft
+## Limits of this write-up
 Digitised curves are readings of published figures (accuracy ~0.5-3%, method and calibration check in `data/digitised_curves.csv`), not the authors' tables; the MICROSCOPE curve is the 2018 first-results curve, the MICROSCOPE 2022 final data, a universal-alpha LLR curve, the ALPS II prospects line and MAGIS/AION curves are missing, and the compiled curves in the ALPS II and Berge figures are secondary. The limb-beam forecast ignores orbit-determination error and atmosphere. The cluster estimate is a crude free-plasma Rutherford calculation. The twins validate design and sensitivity, not new physics.

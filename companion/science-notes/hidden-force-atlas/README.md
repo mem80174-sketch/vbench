@@ -1,4 +1,4 @@
-# HIDDEN-FORCE ATLAS (DRAFT - not posted, not uploaded)
+# HIDDEN-FORCE ATLAS
 
 One open exclusion map of hidden-force couplings vs range, built from the modules of this project.
 Credit: Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot).
@@ -23,7 +23,7 @@ Reproduce: `python build_data.py && python atlas.py` (needs numpy, matplotlib). 
 - `data/digitised_curves.csv` (digitised curves, panels A, A2, A3, B, E; see rules above)
 - `sources/` digitiser scripts, digitised CSV/JSON outputs and `fetch_sources.sh`
 - `data/other_quoted.csv` (panel F: MICROSCOPE, LLR, Cassini, Broussard, GRACE-FO, LISA, NANOGrav, Planck, MAGIS/AION: not map curves)
-- `DRAFT-WRITEUP.md` short write-up (DRAFT)
+- `DRAFT-WRITEUP.md` short write-up (filename unchanged)
 
 ## Honest status
 Not a complete atlas: it now carries digitised Eot-Wash, MICROSCOPE, LLR (q-coupled), ALPS I/II and LZ curves with method tags, but the gaps listed above remain. Verified anchors and our own derived bounds are clearly separated. Nothing here is a discovery or a new limit on physics: the derived rows are consistency calculations and forecasts.

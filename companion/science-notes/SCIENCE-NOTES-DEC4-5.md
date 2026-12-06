@@ -1,14 +1,14 @@
-# Science notes, Dec 4–5, 2026: ideas, tests, limits and open questions (DRAFT for review)
+# Science notes, Dec 4–5, 2026: ideas, tests, limits and open questions
 
 Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot)
 
-Companion to `WHEEL-PORTAL-SKETCH-NOTE.md`. It collects what came out of the Dec 4 afternoon and evening dialog and the overnight runs into Dec 5 (run outputs up to 8:15 AM PT). Written Dec 5, 2026. Status: DRAFT, not posted, not sent.
+Companion to `WHEEL-PORTAL-SKETCH-NOTE.md`. It collects what came out of the Dec 4 afternoon and evening dialog and the overnight runs into Dec 5 (run outputs up to 8:15 AM PT). Written Dec 5, 2026. Status: published Dec 5, 2026 with the public repository.
 
 **What this is not.** It is not a claim of new physics. A simulation or digital twin only knows the rules put into it. It can show whether a proposed experiment could see an effect and how small, and it can reproduce published numbers to show the code is sound. It cannot discover a new force or particle. Every idea below is a HYPOTHESIS until real data support it. Where an idea conflicts with established physics, that is stated plainly in the entry.
 
 **Labels.** HYPOTHESIS = idea from Joseph, no supporting result. ANALOG = a lab system that mimics a piece of the maths, not the physics itself. FRINGE = low prior, included only because it is testable. CHOSEN = an input we picked, not a measured value. FM = from memory, unverified. DISPUTED = published claims that others contest.
 
-**Scope of the review set.** The vbench package, repository, paper and citation file that were already sent for review are unchanged by this note. Nothing here has been posted, uploaded or sent. File names below are those of the working set; the files included in this companion folder are listed in `../README.md`, and some working files named in the text are not included.
+**Scope.** This note is published with the public vbench repository (https://github.com/mem80174-sketch/vbench). File names below are those of the working set; the files included in this companion folder are listed in `../README.md`, and some working files named in the text are not included.
 
 ---
 
@@ -263,7 +263,7 @@ This note covers only ideas and results that can be stated with public sources: 
 This note is part of the `companion/` folder of the vbench repository.
 
 - Song method and write-up: `PUBLIC-METHOD.md`, `PUBLIC-WRITEUP.md` (this folder) and `../music/MUSICAL-EQUATION.md`.
-- Hidden-force atlas draft: `hidden-force-atlas/` (the figure `HIDDEN-FORCE-ATLAS.png` and the write-up draft).
+- Hidden-force atlas: `hidden-force-atlas/` (the figure `HIDDEN-FORCE-ATLAS.png` and the write-up).
 - Lists of no-hit results and look-elsewhere counts: `RULED-OUT.md`, `LOOK-ELSEWHERE.md`.
 - Sketch note with Addendums 1 to 6: `WHEEL-PORTAL-SKETCH-NOTE.md`.
 - Per-track and per-item guides (what, why, how, tests, side stories): `../music/SONG-GUIDE.md` and `STORY-GUIDE.md`.

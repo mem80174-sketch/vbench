@@ -2,7 +2,7 @@
 
 Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot)
 
-Status: DRAFT for a reviewer. Written Dec 5, 2026. Companion to `../README.md` and to `../music/SONG-GUIDE.md` (which does the same job for the tracks).
+Status: Published Dec 5, 2026. Written Dec 5, 2026. Companion to `../README.md` and to `../music/SONG-GUIDE.md` (which does the same job for the tracks).
 
 Each section says what the item is, why it was made, how, what the tests found (with the numbers), the side stories, the dead ends and the open hypotheses. Every idea is a HYPOTHESIS, every number is copied from a file or a source named here, and nothing is a claim of new physics.
 
@@ -70,7 +70,7 @@ Each section says what the item is, why it was made, how, what the tests found (
 
 ## 6. The hidden-force atlas (`hidden-force-atlas/`)
 
-- **What it is.** A draft map of published exclusion limits for hidden-force couplings against range, with a figure, data tables, digitiser scripts and a write-up. It is "not complete" and "not a discovery".
+- **What it is.** A map of published exclusion limits for hidden-force couplings against range, with a figure, data tables, digitiser scripts and a write-up. It is "not complete" and "not a discovery".
 - **Why.** The modules quote bounds from different fields on different axes (Yukawa alpha vs range, dark-photon epsilon vs mass, extra radiation, cluster scattering, direct detection). One page keeps them honest.
 - **How.** Every row is QUOTED (a number in a source that was opened; V checked, S secondary, FM from memory) or DERIVED (our own calculation, never mixed with quoted bounds). 1,189 rows of curves were read off published figures by vector extraction (exact path vertices from the PDF; Eot-Wash, ALPS I, LZ) or colour-mask raster extraction (about 2.5 percent stated accuracy; MICROSCOPE, LLR, ALPS II), each with a calibration check against a number in the paper's own text.
 - **Calibration checks (all passed).** Eot-Wash 2020 crosses alpha = 1 at 38.6 um (text 38.6); the 2007 curve at 55.6 um (text 56); MICROSCOPE plateau 1.06e-11 against the abstract's "< 1e-11"; ALPS II minimum 2.01e-7 against Table IV's 2.0e-7; ALPS I floor 2.911e-7 against 2.905e-7 converted; LZ minimum 2.18e-48 at 40 GeV against 2.2e-48.

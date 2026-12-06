@@ -77,7 +77,7 @@ Every input frequency and its published source is listed in `music/PUBLIC-VOICES
 | `PING-MAP.md` | every ping and sound element measured from the mp3s, and the sky, distance and white-side (HYPOTHESIS) maps |
 | `HOLD-LEVER-TEST-PREREG.md`, `HOLD-LEVER-TEST.md`, `hold-lever/` | the BAO-REWIND hold-lever test: pre-registration, results, render and measurement code, numbers |
 | `FEEDING-TEST-PREREG.md`, `FEEDING-TEST-RESULTS.md` | the feeding test (per-split energy shortfall): pre-registration and sensitivity-twin results |
-| `hidden-force-atlas/` | draft map of published hidden-force limits (write-up, figure, data tables, digitiser scripts) |
+| `hidden-force-atlas/` | map of published hidden-force limits (write-up, figure, data tables, digitiser scripts) |
 
 ### figures/
 | File | What it is |
@@ -97,4 +97,4 @@ Every input frequency and its published source is listed in `music/PUBLIC-VOICES
 
 ## Status
 
-Draft, for review. Licence: the audio, figures and notes in this folder are CC BY 4.0 (`../LICENSE-MEDIA.md`); the scripts are MIT (`../LICENSE`). The ideas are the author's hypotheses, written with an AI assistant; the checks, numbers and citations are in the notes so a reviewer can verify or reject them.
+Published Dec 5, 2026. Licence: the audio, figures and notes in this folder are CC BY 4.0 (`../LICENSE-MEDIA.md`); the scripts are MIT (`../LICENSE`). The ideas are the author's hypotheses, written with an AI assistant; the checks, numbers and citations are in the notes so a reviewer can verify or reject them.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HIDDEN-FORCE ATLAS figure (DRAFT, not posted). Reads data/*.csv (run build_data.py first) and draws six panels:
+"""HIDDEN-FORCE ATLAS figure. Reads data/*.csv (run build_data.py first) and draws six panels:
 A universal Yukawa, A2/A3 q=B and q=B-L Yukawa, B dark-photon, C Delta Neff, D cluster sigma/m, E LZ, F quoted numbers that are NOT map curves.
 Quoted (verified, or digitised from the cited figure with a calibration check) = black/blue/green; our own derivations/forecasts = red/orange dashed. Writes HIDDEN-FORCE-ATLAS.png and .pdf."""
 import csv, os, numpy as np
@@ -52,5 +52,5 @@ for i, c, ls, lab in (("LZ_2025_power_constrained_90CL", "k", "-", "LZ 2025 powe
 a.set_xscale("log"); a.set_yscale("log"); a.set_xlim(8, 1e4); a.set_ylim(5e-49, 1e-44); a.set_xlabel("WIMP mass (GeV)"); a.set_ylabel("sigma_SI (cm^2)"); a.set_title("E. Direct detection (LZ 2025)"); a.legend(fontsize=6)
 # F
 a = ax[1, 3]; a.axis("off"); o = R("other_quoted.csv"); a.text(0, 1, "F. Quoted numbers that are NOT map curves\n(verification: V checked, S secondary, FM memory)\n\n" + "\n".join("%s: %s [%s]" % (r["item"], r["value"][:58], r["verification"][:2]) for r in o), fontsize=6.3, va="top", family="monospace")
-fig.suptitle("HIDDEN-FORCE ATLAS - DRAFT, not posted. Black/blue/green = quoted (verified or digitised from the cited figure, method tagged in the CSV); red/orange = our derivations or forecasts. Credit: Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot)", fontsize=9)
+fig.suptitle("HIDDEN-FORCE ATLAS. Black/blue/green = quoted (verified or digitised from the cited figure, method tagged in the CSV); red/orange = our derivations or forecasts. Credit: Joseph A. Guidetti, with his AI assistant Aaron (Grok Bot)", fontsize=9)
 fig.tight_layout(rect=(0, 0, 1, 0.97)); fig.savefig(os.path.join(HERE, "HIDDEN-FORCE-ATLAS.png"), dpi=120); fig.savefig(os.path.join(HERE, "HIDDEN-FORCE-ATLAS.pdf")); print("figure written")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HIDDEN-FORCE ATLAS (DRAFT, not posted): build the CSV tables.
+"""HIDDEN-FORCE ATLAS: build the CSV tables.
 QUOTED rows hold numbers copied from a source we opened (verification column: V = checked against the abstract/paper text this run; S = secondary summary, verify against the paper; FM = from memory, UNVERIFIED and drawn hollow/grey).
 DERIVED rows are our own calculations/forecasts, produced from the module JSONs in ../digital-twins/twin-results and tagged derived_by_us = yes. Curves digitised from published figures are read from sources/*.csv (produced by the sources/digitize_*.py scripts) and tagged with the digitisation METHOD and a calibration check against numbers quoted in each paper's text.
 Usage: python build_data.py   (needs numpy; reads ../digital-twins/twin-results/*.json)"""
