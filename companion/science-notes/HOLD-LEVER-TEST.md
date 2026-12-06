@@ -58,3 +58,7 @@ The pre-registered formal box is **unclear**, because a few short-window peak-fr
 ## 6. The seesaw picture, in plain words
 
 Joseph's earlier idea, written in the science notes as a hypothesis, is that a broad dent can be widened and see-sawed to make waves. This test is an illustration in sound of a related picture, not a test of that idea in physics. The hold is the pivot. Raising the pivot flattens the arms and then tips them downward; the lever/fader track is that seesaw running continuously, two cycles in 32 s, with the same residual scan at the end. No claim is made that the mock-array song is a measurement of a dent or of a wave in space.
+
+## Display note: pings look brighter after step 0 (added 2026-12-05)
+
+Joseph noticed that from step 1 onward the scan pings, and the gold lines, look brighter in the spectrograms. The audio does not change: the scan's RMS level (-34.1 dBFS) and peak (-21.8 dBFS) are identical in every step and in the lever track. The change is in the display. Each spectrogram sets its colour scale from its own brightest bin (vmax = image max, 70 dB range). At step 0 the sweep holds the brightest bin (-41.9 dB). As the hold rises, the gliding tones move faster across STFT bins, so their brightest bin falls (-46.4 to -48.6 dB), the scan's brightest bin (-44.0 dB) becomes the image max, and the whole scale shifts about 2 dB. The pings stay put in time, pitch and loudness; only the colour scale moves. A fixed vmax across steps removes the effect.
